@@ -6,7 +6,7 @@ import joblib
 import numpy as np
 
 BASE = Path(__file__).parent
-DATA = BASE / "data" / "sample_barangay_health_services_500.csv"
+DATA = BASE / "sample_barangay_health_services_500.csv"
 MODEL = BASE / "health_demand_model.joblib"
 
 df = pd.read_csv(DATA, parse_dates=["Visit_Date"])

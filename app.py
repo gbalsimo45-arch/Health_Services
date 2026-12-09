@@ -6,7 +6,7 @@ from pathlib import Path
 st.set_page_config(page_title="Barangay Health Service Analytics", page_icon="🏥", layout="wide")
 st.title("🏥 Barangay Health Service Analytics Dashboard")
 
-DATA_PATH = Path(__file__).parent / "data" / "sample_barangay_health_services_500.csv"
+DATA_PATH = Path(__file__).parent / "sample_barangay_health_services_500.csv"
 
 @st.cache_data
 def load_data():

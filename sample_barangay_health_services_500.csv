@@ -1,0 +1,501 @@
+Record_ID,Patient_ID,Visit_Date,Age,Age_Group,Sex,Barangay,Purok,Service_Type,Consultation_Type,Health_Program,Visit_Category,First_Time_Visit,Follow_Up_Visit,Maternal_Service,Child_Health_Service,Immunization_Service,Nutrition_Service,Family_Planning_Service,Prenatal_Visit,Referral_Status,Healthcare_Provider,Waiting_Time_Minutes,Medicine_Availability,Monthly_Service_Count
+HS0001,P0210,2025-02-02,10,6–12,Female,Santa Cruz,Purok 7,Maternal Care,Follow-up,Primary Care,New Visit,Yes,No,Yes,No,Yes,No,Yes,No,Referred,Doctor,13,Limited,50
+HS0002,P0191,2025-10-10,56,20–59,Female,Poblacion,Purok 6,General Consultation,Scheduled,Primary Care,Follow-up Visit,No,Yes,No,Yes,No,Yes,No,No,Not Referred,Doctor,63,Available,54
+HS0003,P0145,2025-08-27,82,60+,Female,Santa Cruz,Purok 8,Family Planning,Follow-up,Nutrition,Follow-up Visit,No,No,No,Yes,No,No,No,No,Not Referred,Doctor,71,Limited,38
+HS0004,P0230,2025-06-10,74,60+,Female,Poblacion,Purok 8,Family Planning,Follow-up,Nutrition,New Visit,No,No,No,No,No,No,No,No,Not Referred,Doctor,89,Limited,53
+HS0005,P0034,2025-06-08,24,20–59,Male,Poblacion,Purok 6,General Consultation,Walk-in,Family Planning,Follow-up Visit,Yes,Yes,No,No,No,No,Yes,No,Not Referred,Nurse,71,Available,53
+HS0006,P0239,2025-11-10,39,20–59,Female,Poblacion,Purok 3,Maternal Care,Scheduled,Family Planning,Follow-up Visit,Yes,Yes,No,Yes,No,No,No,No,Referred,BHW,26,Limited,29
+HS0007,P0221,2025-02-01,46,20–59,Female,San Roque,Purok 5,General Consultation,Walk-in,Maternal and Child Health,Follow-up Visit,No,No,No,Yes,No,No,Yes,No,Not Referred,Nurse,47,Available,50
+HS0008,P0131,2025-09-12,22,20–59,Male,Santa Cruz,Purok 4,Nutrition,Scheduled,Family Planning,Follow-up Visit,Yes,No,No,No,No,No,No,Yes,Not Referred,Doctor,56,Available,41
+HS0009,P0190,2025-03-15,23,20–59,Female,San Roque,Purok 6,Family Planning,Walk-in,Nutrition,Follow-up Visit,No,No,No,No,Yes,No,No,No,Not Referred,Doctor,119,Available,37
+HS0010,P0135,2025-02-04,21,20–59,Female,Poblacion,Purok 7,Nutrition,Follow-up,Maternal and Child Health,New Visit,Yes,No,Yes,No,No,No,Yes,No,Not Referred,Doctor,66,Available,50
+HS0011,P0070,2025-07-12,85,60+,Male,Poblacion,Purok 3,General Consultation,Walk-in,Family Planning,Follow-up Visit,Yes,Yes,No,No,No,No,Yes,No,Referred,Doctor,78,Available,42
+HS0012,P0208,2025-12-23,64,60+,Female,New Visayas,Purok 5,General Consultation,Scheduled,Primary Care,Follow-up Visit,No,No,No,No,No,No,No,No,Not Referred,Midwife,90,Unavailable,44
+HS0013,P0064,2025-09-26,72,60+,Female,New Visayas,Purok 1,General Consultation,Walk-in,Nutrition,New Visit,Yes,No,Yes,No,No,No,No,Yes,Not Referred,Nurse,47,Available,41
+HS0014,P0082,2025-10-05,70,60+,Female,Santa Cruz,Purok 6,General Consultation,Follow-up,Family Planning,New Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Nurse,116,Available,54
+HS0015,P0135,2025-09-19,82,60+,Male,Poblacion,Purok 4,General Consultation,Follow-up,Nutrition,New Visit,No,Yes,Yes,No,No,No,No,No,Not Referred,Nurse,83,Available,41
+HS0016,P0217,2025-10-14,9,6–12,Female,New Visayas,Purok 4,General Consultation,Follow-up,Family Planning,Follow-up Visit,Yes,No,No,No,No,Yes,No,No,Not Referred,BHW,103,Available,54
+HS0017,P0100,2025-07-07,75,60+,Female,Santa Cruz,Purok 5,Nutrition,Scheduled,Primary Care,New Visit,Yes,No,No,No,No,No,No,Yes,Not Referred,BHW,91,Limited,42
+HS0018,P0128,2025-02-16,6,6–12,Female,San Roque,Purok 2,General Consultation,Walk-in,Nutrition,Follow-up Visit,No,No,No,No,No,No,No,No,Not Referred,Doctor,77,Available,50
+HS0019,P0011,2025-11-03,41,20–59,Female,Poblacion,Purok 5,General Consultation,Follow-up,Family Planning,Follow-up Visit,Yes,Yes,No,No,Yes,No,No,Yes,Not Referred,Nurse,8,Unavailable,29
+HS0020,P0031,2025-06-14,51,20–59,Male,New Visayas,Purok 6,Family Planning,Scheduled,Nutrition,Follow-up Visit,Yes,Yes,No,No,No,No,No,Yes,Not Referred,Midwife,72,Available,53
+HS0021,P0015,2025-07-02,31,20–59,Female,San Roque,Purok 3,Maternal Care,Follow-up,Family Planning,New Visit,Yes,No,No,No,No,No,No,No,Not Referred,BHW,20,Available,42
+HS0022,P0019,2025-05-16,13,13–19,Female,Poblacion,Purok 2,Child Health,Follow-up,Maternal and Child Health,Follow-up Visit,Yes,No,No,No,No,No,No,No,Not Referred,BHW,74,Available,33
+HS0023,P0225,2025-03-08,17,13–19,Male,San Isidro,Purok 4,Maternal Care,Scheduled,Nutrition,Follow-up Visit,Yes,No,No,No,Yes,No,No,No,Not Referred,Nurse,86,Available,37
+HS0024,P0219,2025-12-05,71,60+,Male,San Roque,Purok 2,Family Planning,Follow-up,Maternal and Child Health,New Visit,No,No,No,No,No,No,No,Yes,Not Referred,BHW,68,Unavailable,44
+HS0025,P0213,2025-10-13,28,20–59,Female,Poblacion,Purok 3,Maternal Care,Follow-up,Family Planning,Follow-up Visit,Yes,Yes,No,Yes,Yes,No,No,Yes,Not Referred,BHW,40,Available,54
+HS0026,P0015,2025-08-24,27,20–59,Male,San Isidro,Purok 6,Immunization,Scheduled,Primary Care,New Visit,Yes,No,No,Yes,Yes,No,Yes,No,Not Referred,Doctor,11,Available,38
+HS0027,P0021,2025-05-27,79,60+,Male,San Roque,Purok 1,Child Health,Walk-in,Maternal and Child Health,Follow-up Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Midwife,82,Available,33
+HS0028,P0073,2025-10-28,13,13–19,Female,New Visayas,Purok 6,Immunization,Walk-in,Primary Care,New Visit,Yes,No,Yes,No,Yes,No,No,No,Not Referred,Midwife,86,Limited,54
+HS0029,P0147,2025-07-19,78,60+,Male,Poblacion,Purok 2,General Consultation,Scheduled,Nutrition,New Visit,No,Yes,No,No,No,No,No,No,Not Referred,BHW,60,Available,42
+HS0030,P0087,2025-06-11,79,60+,Male,San Roque,Purok 8,Immunization,Scheduled,Primary Care,New Visit,Yes,No,No,No,No,No,Yes,Yes,Not Referred,Doctor,88,Available,53
+HS0031,P0127,2025-06-14,51,20–59,Female,New Visayas,Purok 6,General Consultation,Walk-in,Maternal and Child Health,New Visit,Yes,No,Yes,Yes,No,No,No,No,Not Referred,Midwife,95,Limited,53
+HS0032,P0045,2025-03-24,15,13–19,Male,New Visayas,Purok 3,Child Health,Walk-in,Family Planning,New Visit,Yes,No,No,No,No,No,No,No,Not Referred,Midwife,64,Available,37
+HS0033,P0190,2025-02-03,14,13–19,Female,New Visayas,Purok 5,General Consultation,Follow-up,Maternal and Child Health,Follow-up Visit,Yes,No,No,No,No,No,No,No,Not Referred,BHW,10,Available,50
+HS0034,P0082,2025-07-22,25,20–59,Male,Poblacion,Purok 1,General Consultation,Follow-up,Primary Care,New Visit,Yes,No,No,Yes,No,No,No,Yes,Referred,Nurse,105,Available,42
+HS0035,P0018,2025-11-21,50,20–59,Male,New Visayas,Purok 1,General Consultation,Walk-in,Primary Care,New Visit,No,No,No,No,No,No,No,No,Not Referred,Nurse,59,Available,29
+HS0036,P0193,2025-01-24,14,13–19,Female,New Visayas,Purok 8,Family Planning,Scheduled,Primary Care,Follow-up Visit,No,Yes,No,Yes,No,Yes,No,No,Not Referred,Doctor,83,Unavailable,35
+HS0037,P0234,2025-11-10,39,20–59,Male,San Isidro,Purok 7,General Consultation,Walk-in,Family Planning,Follow-up Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Nurse,110,Available,29
+HS0038,P0004,2025-10-30,10,6–12,Female,San Roque,Purok 2,Child Health,Follow-up,Nutrition,New Visit,No,No,Yes,Yes,No,No,No,No,Not Referred,BHW,47,Limited,54
+HS0039,P0114,2025-04-12,46,20–59,Male,San Roque,Purok 3,Family Planning,Follow-up,Family Planning,Follow-up Visit,Yes,No,No,No,Yes,No,No,No,Not Referred,Doctor,77,Available,44
+HS0040,P0215,2025-08-19,2,0–5,Male,San Roque,Purok 2,General Consultation,Follow-up,Primary Care,New Visit,Yes,No,No,No,No,No,No,No,Not Referred,Nurse,7,Available,38
+HS0041,P0183,2025-03-02,61,60+,Female,San Isidro,Purok 4,Child Health,Scheduled,Maternal and Child Health,Follow-up Visit,No,No,No,Yes,No,No,No,No,Not Referred,Nurse,107,Available,37
+HS0042,P0222,2025-10-04,5,0–5,Female,New Visayas,Purok 3,General Consultation,Scheduled,Primary Care,New Visit,No,No,No,Yes,Yes,No,No,No,Not Referred,BHW,11,Available,54
+HS0043,P0108,2025-09-13,17,13–19,Female,New Visayas,Purok 3,General Consultation,Follow-up,Maternal and Child Health,Follow-up Visit,Yes,No,Yes,Yes,No,No,Yes,No,Not Referred,Doctor,67,Available,41
+HS0044,P0097,2025-05-10,15,13–19,Female,San Isidro,Purok 5,Child Health,Scheduled,Nutrition,Follow-up Visit,No,No,Yes,No,No,No,Yes,No,Not Referred,BHW,45,Available,33
+HS0045,P0184,2025-01-25,71,60+,Female,New Visayas,Purok 2,Family Planning,Scheduled,Family Planning,Follow-up Visit,Yes,No,No,No,No,No,No,No,Not Referred,Nurse,9,Available,35
+HS0046,P0040,2025-12-21,5,0–5,Female,San Isidro,Purok 8,General Consultation,Follow-up,Maternal and Child Health,Follow-up Visit,No,Yes,No,No,Yes,No,No,No,Not Referred,Midwife,58,Limited,44
+HS0047,P0063,2025-06-12,37,20–59,Female,Santa Cruz,Purok 6,Maternal Care,Scheduled,Family Planning,Follow-up Visit,No,No,No,No,Yes,No,No,No,Not Referred,BHW,113,Available,53
+HS0048,P0156,2025-11-22,51,20–59,Female,San Roque,Purok 7,General Consultation,Follow-up,Nutrition,New Visit,No,Yes,No,No,No,No,No,No,Not Referred,Midwife,24,Limited,29
+HS0049,P0174,2025-09-05,44,20–59,Male,San Roque,Purok 2,Maternal Care,Scheduled,Maternal and Child Health,Follow-up Visit,No,No,No,No,No,No,No,No,Not Referred,BHW,38,Available,41
+HS0050,P0031,2025-10-12,58,20–59,Male,Poblacion,Purok 6,Maternal Care,Follow-up,Family Planning,Follow-up Visit,No,No,No,No,No,Yes,No,No,Not Referred,Doctor,26,Available,54
+HS0051,P0132,2025-10-05,69,60+,Male,Santa Cruz,Purok 7,Maternal Care,Walk-in,Maternal and Child Health,Follow-up Visit,No,No,Yes,No,No,No,No,No,Not Referred,Midwife,19,Available,54
+HS0052,P0095,2025-03-13,34,20–59,Female,San Isidro,Purok 2,Maternal Care,Walk-in,Primary Care,New Visit,No,Yes,No,No,Yes,No,No,No,Not Referred,BHW,31,Limited,37
+HS0053,P0130,2025-05-13,71,60+,Male,San Isidro,Purok 7,General Consultation,Walk-in,Family Planning,New Visit,Yes,No,No,No,Yes,No,No,No,Not Referred,Midwife,71,Available,33
+HS0054,P0249,2025-06-20,28,20–59,Male,Poblacion,Purok 3,Child Health,Scheduled,Family Planning,Follow-up Visit,Yes,Yes,Yes,No,No,No,No,No,Not Referred,Nurse,95,Available,53
+HS0055,P0020,2025-07-01,84,60+,Female,New Visayas,Purok 7,Child Health,Follow-up,Primary Care,New Visit,Yes,No,Yes,Yes,No,Yes,No,No,Not Referred,Nurse,85,Available,42
+HS0056,P0258,2025-01-16,43,20–59,Female,Poblacion,Purok 4,Child Health,Walk-in,Family Planning,New Visit,No,Yes,Yes,Yes,No,No,No,Yes,Not Referred,Doctor,94,Available,35
+HS0057,P0117,2025-07-19,63,60+,Male,Santa Cruz,Purok 7,General Consultation,Walk-in,Family Planning,New Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Doctor,88,Limited,42
+HS0058,P0200,2025-02-26,75,60+,Female,New Visayas,Purok 2,Immunization,Follow-up,Family Planning,Follow-up Visit,Yes,No,No,No,No,No,No,No,Not Referred,Doctor,49,Available,50
+HS0059,P0110,2025-09-29,68,60+,Female,Poblacion,Purok 4,Immunization,Follow-up,Maternal and Child Health,New Visit,No,No,No,No,No,No,Yes,No,Not Referred,Nurse,109,Unavailable,41
+HS0060,P0081,2025-09-07,73,60+,Male,San Roque,Purok 3,General Consultation,Scheduled,Nutrition,New Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Doctor,24,Available,41
+HS0061,P0200,2025-12-03,46,20–59,Female,San Roque,Purok 2,General Consultation,Scheduled,Nutrition,New Visit,No,Yes,No,No,No,No,No,No,Not Referred,Midwife,86,Available,44
+HS0062,P0179,2025-09-29,4,0–5,Female,San Isidro,Purok 3,Immunization,Scheduled,Nutrition,Follow-up Visit,No,Yes,Yes,No,No,No,Yes,No,Not Referred,Doctor,17,Available,41
+HS0063,P0038,2025-05-14,42,20–59,Male,Santa Cruz,Purok 4,Child Health,Walk-in,Nutrition,Follow-up Visit,Yes,No,No,No,No,No,No,No,Not Referred,Midwife,93,Available,33
+HS0064,P0183,2025-12-20,16,13–19,Male,San Roque,Purok 2,General Consultation,Walk-in,Nutrition,New Visit,Yes,Yes,Yes,No,No,No,No,No,Referred,Midwife,15,Available,44
+HS0065,P0196,2025-05-30,76,60+,Female,San Roque,Purok 6,Family Planning,Follow-up,Nutrition,New Visit,Yes,Yes,No,Yes,No,No,No,No,Not Referred,Doctor,30,Available,33
+HS0066,P0101,2025-04-29,21,20–59,Male,San Roque,Purok 5,Maternal Care,Scheduled,Nutrition,Follow-up Visit,Yes,Yes,No,No,Yes,No,No,No,Not Referred,Midwife,50,Available,44
+HS0067,P0240,2025-11-27,20,20–59,Male,New Visayas,Purok 7,Child Health,Follow-up,Nutrition,New Visit,Yes,Yes,No,No,No,Yes,No,No,Not Referred,BHW,85,Available,29
+HS0068,P0166,2025-05-16,22,20–59,Female,Santa Cruz,Purok 6,Immunization,Follow-up,Primary Care,Follow-up Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Midwife,10,Available,33
+HS0069,P0087,2025-01-28,55,20–59,Male,San Isidro,Purok 2,Immunization,Walk-in,Primary Care,New Visit,Yes,No,No,No,No,No,No,No,Not Referred,Midwife,34,Unavailable,35
+HS0070,P0003,2025-06-21,49,20–59,Female,New Visayas,Purok 1,Maternal Care,Walk-in,Family Planning,Follow-up Visit,Yes,No,No,No,No,No,No,No,Not Referred,BHW,43,Available,53
+HS0071,P0175,2025-10-18,81,60+,Female,New Visayas,Purok 4,Nutrition,Follow-up,Family Planning,New Visit,No,Yes,No,No,No,Yes,No,No,Not Referred,Midwife,89,Available,54
+HS0072,P0055,2025-03-11,36,20–59,Male,New Visayas,Purok 4,Immunization,Walk-in,Nutrition,Follow-up Visit,No,No,No,No,No,No,No,No,Not Referred,BHW,116,Available,37
+HS0073,P0196,2025-06-18,24,20–59,Female,Santa Cruz,Purok 2,Immunization,Scheduled,Primary Care,New Visit,Yes,No,No,No,No,No,No,No,Not Referred,Nurse,76,Available,53
+HS0074,P0136,2025-02-17,5,0–5,Male,San Isidro,Purok 7,Maternal Care,Follow-up,Family Planning,Follow-up Visit,No,Yes,Yes,Yes,No,Yes,No,Yes,Referred,BHW,63,Available,50
+HS0075,P0121,2025-09-08,1,0–5,Male,Santa Cruz,Purok 5,Child Health,Follow-up,Primary Care,Follow-up Visit,Yes,No,No,Yes,No,Yes,No,No,Not Referred,BHW,44,Unavailable,41
+HS0076,P0043,2025-06-23,32,20–59,Female,San Isidro,Purok 6,General Consultation,Follow-up,Maternal and Child Health,Follow-up Visit,Yes,No,No,No,No,Yes,Yes,No,Not Referred,Midwife,100,Available,53
+HS0077,P0185,2025-05-01,79,60+,Male,San Isidro,Purok 1,Immunization,Walk-in,Maternal and Child Health,New Visit,Yes,No,No,Yes,Yes,No,No,No,Referred,Nurse,17,Limited,33
+HS0078,P0043,2025-03-24,45,20–59,Female,San Roque,Purok 7,Immunization,Walk-in,Primary Care,New Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Doctor,19,Available,37
+HS0079,P0109,2025-07-26,76,60+,Male,New Visayas,Purok 2,Nutrition,Walk-in,Family Planning,Follow-up Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,BHW,28,Limited,42
+HS0080,P0217,2025-09-02,9,6–12,Female,San Roque,Purok 4,Immunization,Walk-in,Nutrition,Follow-up Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Midwife,36,Available,41
+HS0081,P0239,2025-12-10,8,6–12,Male,San Isidro,Purok 4,Immunization,Walk-in,Maternal and Child Health,New Visit,Yes,Yes,No,Yes,No,No,No,No,Not Referred,Midwife,58,Unavailable,44
+HS0082,P0257,2025-06-09,71,60+,Female,San Roque,Purok 7,Nutrition,Follow-up,Nutrition,New Visit,Yes,No,No,No,No,No,No,No,Not Referred,Nurse,114,Available,53
+HS0083,P0249,2025-02-28,10,6–12,Female,San Isidro,Purok 3,Immunization,Walk-in,Primary Care,New Visit,No,No,No,Yes,No,No,No,No,Not Referred,Midwife,80,Available,50
+HS0084,P0144,2025-10-31,5,0–5,Male,Santa Cruz,Purok 2,General Consultation,Follow-up,Maternal and Child Health,Follow-up Visit,No,No,No,No,No,No,No,No,Not Referred,Nurse,49,Available,54
+HS0085,P0052,2025-08-18,35,20–59,Male,San Isidro,Purok 3,General Consultation,Scheduled,Nutrition,Follow-up Visit,No,No,No,No,No,No,No,No,Not Referred,Midwife,29,Available,38
+HS0086,P0218,2025-09-13,79,60+,Female,San Roque,Purok 3,General Consultation,Scheduled,Maternal and Child Health,Follow-up Visit,No,No,No,Yes,No,No,Yes,No,Not Referred,BHW,80,Available,41
+HS0087,P0208,2025-02-05,59,20–59,Male,San Isidro,Purok 2,General Consultation,Walk-in,Family Planning,Follow-up Visit,No,Yes,No,Yes,Yes,No,No,No,Referred,BHW,34,Available,50
+HS0088,P0257,2025-04-25,9,6–12,Male,San Isidro,Purok 2,Immunization,Walk-in,Primary Care,New Visit,Yes,Yes,Yes,Yes,Yes,No,No,No,Not Referred,Midwife,118,Available,44
+HS0089,P0169,2025-10-08,72,60+,Female,New Visayas,Purok 2,Child Health,Scheduled,Primary Care,New Visit,Yes,Yes,No,No,Yes,No,No,No,Not Referred,Doctor,60,Limited,54
+HS0090,P0037,2025-10-31,72,60+,Female,San Isidro,Purok 4,Child Health,Walk-in,Nutrition,New Visit,Yes,Yes,No,No,Yes,No,No,No,Not Referred,Doctor,68,Available,54
+HS0091,P0131,2025-06-08,69,60+,Female,Poblacion,Purok 3,General Consultation,Follow-up,Family Planning,Follow-up Visit,Yes,No,No,Yes,No,No,No,No,Not Referred,Doctor,109,Limited,53
+HS0092,P0117,2025-10-21,77,60+,Male,San Isidro,Purok 4,Maternal Care,Walk-in,Maternal and Child Health,New Visit,No,Yes,No,Yes,No,Yes,No,No,Not Referred,BHW,40,Available,54
+HS0093,P0219,2025-11-04,21,20–59,Female,San Roque,Purok 6,General Consultation,Walk-in,Primary Care,New Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Doctor,59,Available,29
+HS0094,P0102,2025-05-22,84,60+,Female,Poblacion,Purok 2,Nutrition,Follow-up,Family Planning,New Visit,No,Yes,No,Yes,No,No,No,No,Not Referred,Doctor,66,Available,33
+HS0095,P0086,2025-11-24,28,20–59,Female,San Isidro,Purok 8,General Consultation,Scheduled,Maternal and Child Health,New Visit,No,No,No,No,No,No,No,No,Not Referred,Midwife,36,Available,29
+HS0096,P0021,2025-04-16,69,60+,Male,Poblacion,Purok 7,Maternal Care,Walk-in,Primary Care,Follow-up Visit,Yes,No,No,No,No,Yes,No,No,Referred,Midwife,11,Available,44
+HS0097,P0217,2025-03-29,50,20–59,Female,San Roque,Purok 2,General Consultation,Follow-up,Nutrition,New Visit,No,Yes,No,No,Yes,No,No,No,Not Referred,Doctor,37,Available,37
+HS0098,P0196,2025-09-07,67,60+,Male,Santa Cruz,Purok 3,Maternal Care,Walk-in,Maternal and Child Health,New Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,BHW,18,Available,41
+HS0099,P0011,2025-08-21,54,20–59,Female,New Visayas,Purok 2,Immunization,Follow-up,Family Planning,Follow-up Visit,Yes,Yes,No,No,Yes,No,Yes,No,Not Referred,Nurse,83,Available,38
+HS0100,P0113,2025-02-21,55,20–59,Male,San Isidro,Purok 3,Child Health,Follow-up,Maternal and Child Health,New Visit,Yes,No,No,No,No,No,No,No,Not Referred,Doctor,5,Available,50
+HS0101,P0125,2025-10-31,53,20–59,Female,New Visayas,Purok 3,General Consultation,Follow-up,Nutrition,New Visit,Yes,Yes,No,Yes,Yes,No,No,No,Not Referred,Midwife,41,Available,54
+HS0102,P0122,2025-03-14,67,60+,Female,San Isidro,Purok 2,Family Planning,Follow-up,Nutrition,New Visit,No,No,No,Yes,No,No,No,No,Not Referred,Nurse,107,Limited,37
+HS0103,P0239,2025-10-21,63,60+,Male,Santa Cruz,Purok 1,Immunization,Walk-in,Primary Care,Follow-up Visit,Yes,No,No,No,No,No,Yes,No,Not Referred,BHW,70,Available,54
+HS0104,P0040,2025-01-03,12,6–12,Male,San Roque,Purok 4,Child Health,Follow-up,Maternal and Child Health,New Visit,Yes,No,No,Yes,Yes,No,No,No,Not Referred,Doctor,82,Available,35
+HS0105,P0080,2025-10-18,71,60+,Female,Santa Cruz,Purok 6,Family Planning,Walk-in,Primary Care,Follow-up Visit,Yes,Yes,No,No,Yes,No,Yes,No,Not Referred,Midwife,82,Available,54
+HS0106,P0047,2025-10-15,46,20–59,Female,Santa Cruz,Purok 3,Nutrition,Scheduled,Nutrition,Follow-up Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,BHW,39,Limited,54
+HS0107,P0064,2025-10-12,28,20–59,Male,San Roque,Purok 7,General Consultation,Walk-in,Family Planning,Follow-up Visit,No,Yes,No,No,No,No,No,No,Not Referred,BHW,78,Available,54
+HS0108,P0235,2025-08-31,44,20–59,Male,San Isidro,Purok 3,General Consultation,Scheduled,Family Planning,New Visit,No,No,No,No,No,No,No,No,Not Referred,Nurse,30,Available,38
+HS0109,P0244,2025-06-22,83,60+,Female,San Roque,Purok 8,General Consultation,Follow-up,Maternal and Child Health,Follow-up Visit,Yes,Yes,No,No,Yes,No,No,No,Not Referred,Nurse,78,Limited,53
+HS0110,P0012,2025-09-15,73,60+,Female,New Visayas,Purok 2,General Consultation,Scheduled,Maternal and Child Health,New Visit,No,Yes,Yes,No,No,No,No,No,Referred,Doctor,84,Limited,41
+HS0111,P0164,2025-04-12,71,60+,Male,New Visayas,Purok 5,Maternal Care,Walk-in,Nutrition,New Visit,Yes,Yes,No,Yes,No,No,No,No,Not Referred,BHW,106,Available,44
+HS0112,P0061,2025-10-12,40,20–59,Male,New Visayas,Purok 7,Nutrition,Walk-in,Nutrition,New Visit,Yes,No,Yes,No,No,Yes,Yes,No,Not Referred,Nurse,111,Available,54
+HS0113,P0050,2025-07-22,67,60+,Male,Poblacion,Purok 1,Nutrition,Follow-up,Family Planning,New Visit,No,No,No,No,No,Yes,No,No,Referred,Midwife,7,Available,42
+HS0114,P0076,2025-06-17,33,20–59,Female,San Roque,Purok 8,Immunization,Scheduled,Primary Care,New Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Midwife,39,Available,53
+HS0115,P0051,2025-07-04,59,20–59,Female,Poblacion,Purok 3,Maternal Care,Scheduled,Primary Care,New Visit,Yes,No,No,No,No,No,No,No,Not Referred,BHW,68,Limited,42
+HS0116,P0127,2025-07-27,55,20–59,Male,Santa Cruz,Purok 4,Family Planning,Scheduled,Maternal and Child Health,New Visit,Yes,No,No,Yes,Yes,No,No,No,Not Referred,BHW,42,Available,42
+HS0117,P0258,2025-01-14,22,20–59,Male,New Visayas,Purok 6,Nutrition,Walk-in,Maternal and Child Health,New Visit,Yes,No,No,No,No,No,No,No,Not Referred,BHW,76,Available,35
+HS0118,P0152,2025-02-21,23,20–59,Male,Poblacion,Purok 6,General Consultation,Scheduled,Maternal and Child Health,Follow-up Visit,No,No,No,No,No,No,No,No,Referred,Midwife,104,Available,50
+HS0119,P0188,2025-03-31,6,6–12,Female,Santa Cruz,Purok 1,Immunization,Scheduled,Family Planning,Follow-up Visit,Yes,Yes,No,Yes,No,No,Yes,No,Not Referred,Midwife,34,Available,37
+HS0120,P0128,2025-02-11,12,6–12,Female,New Visayas,Purok 7,Family Planning,Follow-up,Primary Care,New Visit,Yes,No,No,No,No,No,No,No,Not Referred,Nurse,108,Available,50
+HS0121,P0004,2025-06-10,37,20–59,Male,New Visayas,Purok 5,General Consultation,Scheduled,Family Planning,Follow-up Visit,Yes,No,No,No,No,Yes,No,No,Not Referred,Midwife,107,Available,53
+HS0122,P0022,2025-09-01,41,20–59,Female,San Isidro,Purok 8,Immunization,Follow-up,Nutrition,New Visit,No,No,No,Yes,No,No,No,Yes,Not Referred,Nurse,111,Available,41
+HS0123,P0070,2025-08-27,15,13–19,Male,Poblacion,Purok 4,Nutrition,Follow-up,Nutrition,New Visit,No,No,Yes,No,No,Yes,Yes,No,Not Referred,Doctor,13,Available,38
+HS0124,P0064,2025-06-21,36,20–59,Female,New Visayas,Purok 5,Nutrition,Walk-in,Nutrition,New Visit,No,No,Yes,Yes,No,No,Yes,No,Not Referred,Nurse,39,Available,53
+HS0125,P0218,2025-11-09,52,20–59,Male,New Visayas,Purok 4,Family Planning,Scheduled,Primary Care,New Visit,No,Yes,No,No,No,No,No,No,Not Referred,Midwife,19,Available,29
+HS0126,P0219,2025-07-26,20,20–59,Male,San Roque,Purok 8,Child Health,Scheduled,Nutrition,New Visit,No,No,No,Yes,No,No,No,No,Not Referred,Nurse,18,Available,42
+HS0127,P0222,2025-01-29,29,20–59,Female,New Visayas,Purok 7,General Consultation,Walk-in,Primary Care,New Visit,No,No,Yes,No,No,No,No,No,Referred,Doctor,11,Available,35
+HS0128,P0166,2025-10-07,32,20–59,Female,Poblacion,Purok 8,General Consultation,Walk-in,Nutrition,New Visit,No,Yes,No,Yes,No,No,No,No,Not Referred,Doctor,56,Limited,54
+HS0129,P0145,2025-07-29,43,20–59,Male,Santa Cruz,Purok 5,Maternal Care,Follow-up,Nutrition,New Visit,Yes,Yes,Yes,No,No,No,No,No,Not Referred,Nurse,15,Unavailable,42
+HS0130,P0169,2025-08-20,32,20–59,Male,Poblacion,Purok 7,Maternal Care,Scheduled,Nutrition,New Visit,Yes,No,No,Yes,No,No,No,No,Referred,Nurse,39,Unavailable,38
+HS0131,P0106,2025-07-26,63,60+,Female,New Visayas,Purok 3,Immunization,Walk-in,Maternal and Child Health,New Visit,Yes,Yes,No,No,Yes,No,No,No,Referred,Doctor,118,Available,42
+HS0132,P0174,2025-07-22,28,20–59,Male,Santa Cruz,Purok 4,Maternal Care,Walk-in,Maternal and Child Health,New Visit,Yes,No,No,No,No,No,No,No,Not Referred,Midwife,107,Available,42
+HS0133,P0206,2025-02-03,37,20–59,Male,New Visayas,Purok 7,Immunization,Walk-in,Maternal and Child Health,New Visit,Yes,No,No,Yes,No,No,No,No,Not Referred,BHW,113,Available,50
+HS0134,P0198,2025-07-24,33,20–59,Female,San Roque,Purok 1,Child Health,Walk-in,Primary Care,New Visit,No,No,No,No,No,No,No,No,Not Referred,BHW,9,Available,42
+HS0135,P0159,2025-10-18,16,13–19,Female,Poblacion,Purok 6,General Consultation,Walk-in,Nutrition,New Visit,No,Yes,No,No,No,No,No,No,Not Referred,Midwife,81,Available,54
+HS0136,P0016,2025-04-21,59,20–59,Female,Poblacion,Purok 1,General Consultation,Follow-up,Primary Care,New Visit,Yes,Yes,Yes,No,No,No,Yes,No,Not Referred,BHW,78,Available,44
+HS0137,P0188,2025-08-09,21,20–59,Female,San Isidro,Purok 5,General Consultation,Follow-up,Maternal and Child Health,New Visit,Yes,No,No,No,Yes,Yes,No,No,Not Referred,Midwife,20,Available,38
+HS0138,P0095,2025-01-12,26,20–59,Female,Santa Cruz,Purok 4,General Consultation,Scheduled,Nutrition,Follow-up Visit,Yes,No,No,Yes,No,No,Yes,No,Not Referred,Nurse,110,Available,35
+HS0139,P0193,2025-05-07,68,60+,Female,Poblacion,Purok 4,Family Planning,Scheduled,Primary Care,New Visit,No,Yes,No,No,No,No,No,No,Not Referred,Doctor,51,Available,33
+HS0140,P0140,2025-06-09,81,60+,Male,New Visayas,Purok 4,Immunization,Follow-up,Family Planning,New Visit,Yes,Yes,No,No,No,No,Yes,No,Not Referred,Nurse,118,Available,53
+HS0141,P0229,2025-12-25,58,20–59,Female,San Isidro,Purok 4,General Consultation,Follow-up,Maternal and Child Health,New Visit,Yes,Yes,Yes,Yes,No,No,No,No,Not Referred,Midwife,18,Available,44
+HS0142,P0088,2025-03-20,78,60+,Male,San Roque,Purok 4,Child Health,Walk-in,Primary Care,Follow-up Visit,Yes,No,No,No,No,No,No,No,Not Referred,Midwife,80,Limited,37
+HS0143,P0242,2025-04-11,73,60+,Female,San Isidro,Purok 4,Maternal Care,Follow-up,Nutrition,Follow-up Visit,No,No,No,No,No,No,No,No,Referred,Doctor,20,Available,44
+HS0144,P0219,2025-05-30,41,20–59,Female,San Roque,Purok 5,General Consultation,Walk-in,Nutrition,Follow-up Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Midwife,115,Available,33
+HS0145,P0086,2025-12-29,66,60+,Male,San Roque,Purok 7,General Consultation,Walk-in,Nutrition,Follow-up Visit,No,Yes,No,No,No,No,Yes,No,Not Referred,Nurse,75,Available,44
+HS0146,P0125,2025-11-08,28,20–59,Male,Poblacion,Purok 5,General Consultation,Scheduled,Family Planning,New Visit,No,Yes,No,No,No,No,No,No,Not Referred,Nurse,13,Available,29
+HS0147,P0138,2025-01-13,40,20–59,Female,San Roque,Purok 6,Maternal Care,Follow-up,Maternal and Child Health,Follow-up Visit,Yes,No,No,Yes,No,No,Yes,No,Not Referred,BHW,29,Available,35
+HS0148,P0200,2025-03-27,46,20–59,Female,Santa Cruz,Purok 7,General Consultation,Walk-in,Family Planning,New Visit,No,Yes,No,No,No,No,No,No,Referred,BHW,46,Available,37
+HS0149,P0179,2025-10-27,82,60+,Female,New Visayas,Purok 8,General Consultation,Walk-in,Maternal and Child Health,Follow-up Visit,No,Yes,Yes,Yes,No,No,No,No,Not Referred,BHW,6,Unavailable,54
+HS0150,P0221,2025-01-22,73,60+,Female,San Isidro,Purok 1,General Consultation,Walk-in,Nutrition,New Visit,No,Yes,Yes,No,No,Yes,Yes,No,Not Referred,Doctor,6,Available,35
+HS0151,P0096,2025-11-09,42,20–59,Female,New Visayas,Purok 6,Maternal Care,Scheduled,Primary Care,New Visit,Yes,No,Yes,No,No,No,No,No,Not Referred,Doctor,112,Available,29
+HS0152,P0131,2025-04-13,56,20–59,Female,New Visayas,Purok 2,General Consultation,Follow-up,Nutrition,Follow-up Visit,No,Yes,No,No,No,No,Yes,No,Not Referred,Nurse,118,Available,44
+HS0153,P0112,2025-12-01,18,13–19,Female,New Visayas,Purok 2,Family Planning,Walk-in,Maternal and Child Health,New Visit,No,Yes,No,Yes,Yes,No,Yes,Yes,Not Referred,Midwife,67,Unavailable,44
+HS0154,P0236,2025-04-18,69,60+,Female,San Isidro,Purok 7,General Consultation,Walk-in,Nutrition,Follow-up Visit,Yes,No,No,No,No,Yes,No,No,Not Referred,BHW,109,Available,44
+HS0155,P0079,2025-06-08,48,20–59,Male,New Visayas,Purok 1,Maternal Care,Walk-in,Family Planning,New Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Nurse,81,Unavailable,53
+HS0156,P0153,2025-08-30,46,20–59,Male,San Roque,Purok 7,Immunization,Walk-in,Family Planning,Follow-up Visit,No,Yes,No,No,No,No,No,No,Not Referred,Nurse,8,Available,38
+HS0157,P0032,2025-02-16,66,60+,Female,Poblacion,Purok 7,Immunization,Walk-in,Family Planning,Follow-up Visit,No,No,No,No,No,No,No,No,Not Referred,Midwife,87,Available,50
+HS0158,P0221,2025-07-23,54,20–59,Female,San Isidro,Purok 8,General Consultation,Scheduled,Primary Care,New Visit,No,No,No,No,Yes,No,No,No,Not Referred,Nurse,7,Limited,42
+HS0159,P0100,2025-07-04,7,6–12,Female,Santa Cruz,Purok 6,Family Planning,Scheduled,Primary Care,Follow-up Visit,No,Yes,No,No,No,No,No,No,Not Referred,Doctor,99,Available,42
+HS0160,P0089,2025-10-14,25,20–59,Female,Poblacion,Purok 7,Family Planning,Scheduled,Family Planning,Follow-up Visit,Yes,Yes,No,Yes,Yes,No,Yes,No,Not Referred,Nurse,47,Available,54
+HS0161,P0151,2025-12-30,16,13–19,Male,San Roque,Purok 1,General Consultation,Follow-up,Maternal and Child Health,Follow-up Visit,Yes,Yes,No,No,Yes,No,No,Yes,Not Referred,Doctor,21,Unavailable,44
+HS0162,P0130,2025-08-31,63,60+,Male,Santa Cruz,Purok 8,General Consultation,Scheduled,Primary Care,New Visit,No,No,No,Yes,No,No,Yes,No,Not Referred,Midwife,34,Available,38
+HS0163,P0220,2025-05-30,3,0–5,Male,Poblacion,Purok 2,Family Planning,Walk-in,Maternal and Child Health,New Visit,Yes,No,No,No,No,No,No,No,Not Referred,Midwife,84,Available,33
+HS0164,P0138,2025-05-29,18,13–19,Male,San Roque,Purok 3,Maternal Care,Scheduled,Family Planning,Follow-up Visit,Yes,No,No,Yes,No,No,No,No,Not Referred,BHW,103,Limited,33
+HS0165,P0134,2025-06-02,51,20–59,Male,San Isidro,Purok 2,General Consultation,Walk-in,Maternal and Child Health,New Visit,No,No,No,No,No,No,No,No,Not Referred,Nurse,71,Limited,53
+HS0166,P0028,2025-10-25,60,60+,Male,San Roque,Purok 4,General Consultation,Follow-up,Primary Care,New Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Nurse,23,Unavailable,54
+HS0167,P0006,2025-04-28,43,20–59,Female,San Isidro,Purok 6,Maternal Care,Walk-in,Nutrition,New Visit,Yes,No,No,No,No,Yes,No,No,Not Referred,Nurse,109,Limited,44
+HS0168,P0104,2025-03-02,74,60+,Female,New Visayas,Purok 3,Child Health,Walk-in,Primary Care,Follow-up Visit,Yes,No,No,Yes,No,No,No,No,Not Referred,Doctor,96,Available,37
+HS0169,P0259,2025-05-03,79,60+,Female,Poblacion,Purok 7,Maternal Care,Follow-up,Maternal and Child Health,New Visit,Yes,Yes,No,Yes,No,Yes,No,No,Not Referred,Doctor,52,Unavailable,33
+HS0170,P0238,2025-01-09,12,6–12,Female,New Visayas,Purok 5,Nutrition,Scheduled,Primary Care,Follow-up Visit,Yes,No,No,No,No,No,No,No,Not Referred,Nurse,69,Available,35
+HS0171,P0163,2025-02-08,81,60+,Female,Santa Cruz,Purok 6,Immunization,Walk-in,Nutrition,Follow-up Visit,Yes,No,No,No,No,No,No,No,Not Referred,BHW,116,Available,50
+HS0172,P0164,2025-02-02,53,20–59,Male,New Visayas,Purok 8,General Consultation,Follow-up,Maternal and Child Health,New Visit,Yes,No,No,Yes,Yes,No,Yes,No,Not Referred,BHW,48,Available,50
+HS0173,P0102,2025-10-09,55,20–59,Male,New Visayas,Purok 4,Immunization,Walk-in,Family Planning,New Visit,Yes,No,No,No,No,No,No,No,Not Referred,Midwife,7,Limited,54
+HS0174,P0046,2025-09-21,9,6–12,Female,Poblacion,Purok 3,Immunization,Follow-up,Maternal and Child Health,Follow-up Visit,No,Yes,No,Yes,No,Yes,No,No,Not Referred,Doctor,21,Available,41
+HS0175,P0003,2025-09-12,53,20–59,Female,New Visayas,Purok 8,General Consultation,Follow-up,Primary Care,New Visit,No,Yes,No,No,No,No,No,Yes,Not Referred,BHW,74,Limited,41
+HS0176,P0088,2025-06-18,62,60+,Female,San Roque,Purok 5,General Consultation,Scheduled,Primary Care,Follow-up Visit,No,Yes,No,No,No,No,No,Yes,Not Referred,Nurse,120,Available,53
+HS0177,P0082,2025-09-19,50,20–59,Female,New Visayas,Purok 5,Immunization,Scheduled,Primary Care,Follow-up Visit,No,No,No,Yes,Yes,No,No,Yes,Not Referred,Midwife,90,Available,41
+HS0178,P0050,2025-02-28,8,6–12,Male,New Visayas,Purok 3,Child Health,Scheduled,Maternal and Child Health,Follow-up Visit,Yes,No,No,Yes,No,No,No,No,Not Referred,Midwife,76,Available,50
+HS0179,P0068,2025-11-25,45,20–59,Male,San Roque,Purok 2,General Consultation,Scheduled,Primary Care,New Visit,No,Yes,Yes,Yes,No,No,No,No,Not Referred,Doctor,42,Available,29
+HS0180,P0007,2025-07-02,80,60+,Male,San Isidro,Purok 2,Immunization,Walk-in,Maternal and Child Health,Follow-up Visit,No,Yes,No,Yes,No,No,Yes,No,Not Referred,BHW,55,Available,42
+HS0181,P0158,2025-12-09,62,60+,Female,Poblacion,Purok 2,Maternal Care,Walk-in,Family Planning,Follow-up Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Midwife,9,Available,44
+HS0182,P0241,2025-02-25,12,6–12,Female,Poblacion,Purok 2,Maternal Care,Walk-in,Family Planning,New Visit,Yes,No,No,No,No,No,No,No,Not Referred,Doctor,48,Available,50
+HS0183,P0179,2025-07-01,82,60+,Female,San Isidro,Purok 6,Child Health,Follow-up,Nutrition,Follow-up Visit,No,Yes,No,No,No,No,No,Yes,Not Referred,Nurse,77,Available,42
+HS0184,P0117,2025-09-12,82,60+,Male,New Visayas,Purok 1,Family Planning,Walk-in,Family Planning,Follow-up Visit,No,Yes,Yes,No,No,No,No,No,Not Referred,Nurse,110,Available,41
+HS0185,P0109,2025-06-30,15,13–19,Male,San Roque,Purok 6,Child Health,Scheduled,Family Planning,Follow-up Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Doctor,112,Available,53
+HS0186,P0080,2025-06-12,69,60+,Female,San Roque,Purok 8,General Consultation,Follow-up,Nutrition,New Visit,Yes,No,No,No,Yes,Yes,No,No,Not Referred,BHW,100,Available,53
+HS0187,P0037,2025-03-02,35,20–59,Male,San Isidro,Purok 7,Immunization,Follow-up,Family Planning,New Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Midwife,7,Available,37
+HS0188,P0156,2025-05-20,51,20–59,Female,San Roque,Purok 4,Maternal Care,Walk-in,Primary Care,New Visit,Yes,Yes,No,Yes,No,No,No,No,Not Referred,Midwife,99,Available,33
+HS0189,P0147,2025-03-29,38,20–59,Male,Santa Cruz,Purok 1,General Consultation,Walk-in,Family Planning,New Visit,No,Yes,No,No,No,No,No,No,Referred,Nurse,30,Available,37
+HS0190,P0002,2025-04-21,67,60+,Female,New Visayas,Purok 7,General Consultation,Follow-up,Maternal and Child Health,New Visit,No,Yes,Yes,No,Yes,No,No,No,Not Referred,Nurse,76,Available,44
+HS0191,P0108,2025-09-07,85,60+,Female,Santa Cruz,Purok 1,General Consultation,Walk-in,Nutrition,Follow-up Visit,Yes,Yes,Yes,Yes,No,Yes,No,No,Not Referred,Doctor,114,Available,41
+HS0192,P0073,2025-08-19,68,60+,Male,Santa Cruz,Purok 6,Immunization,Walk-in,Family Planning,New Visit,No,No,Yes,No,Yes,No,No,No,Not Referred,Doctor,108,Available,38
+HS0193,P0045,2025-08-10,80,60+,Female,New Visayas,Purok 6,Immunization,Follow-up,Maternal and Child Health,Follow-up Visit,No,No,Yes,No,No,No,Yes,No,Not Referred,Midwife,82,Available,38
+HS0194,P0183,2025-05-13,81,60+,Female,San Roque,Purok 2,General Consultation,Follow-up,Primary Care,New Visit,No,No,No,No,No,No,No,No,Not Referred,Nurse,39,Available,33
+HS0195,P0137,2025-12-17,8,6–12,Female,New Visayas,Purok 6,Family Planning,Follow-up,Maternal and Child Health,New Visit,Yes,No,Yes,Yes,No,No,Yes,No,Not Referred,Doctor,65,Available,44
+HS0196,P0165,2025-02-01,22,20–59,Female,San Isidro,Purok 2,Nutrition,Follow-up,Maternal and Child Health,New Visit,No,No,No,No,No,No,No,No,Not Referred,Nurse,86,Available,50
+HS0197,P0185,2025-05-06,62,60+,Male,Poblacion,Purok 2,General Consultation,Walk-in,Family Planning,New Visit,No,Yes,No,No,No,No,Yes,No,Not Referred,Doctor,64,Unavailable,33
+HS0198,P0255,2025-02-13,51,20–59,Male,San Roque,Purok 7,Nutrition,Walk-in,Family Planning,Follow-up Visit,No,No,Yes,No,No,No,No,No,Not Referred,Nurse,51,Available,50
+HS0199,P0208,2025-05-04,5,0–5,Male,Poblacion,Purok 8,General Consultation,Walk-in,Nutrition,Follow-up Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Nurse,51,Available,33
+HS0200,P0161,2025-12-18,9,6–12,Female,Poblacion,Purok 3,Nutrition,Walk-in,Family Planning,Follow-up Visit,Yes,Yes,No,Yes,No,No,No,No,Not Referred,Midwife,74,Limited,44
+HS0201,P0228,2025-05-14,45,20–59,Female,New Visayas,Purok 8,Nutrition,Follow-up,Maternal and Child Health,New Visit,No,No,No,No,No,Yes,No,No,Not Referred,Midwife,9,Available,33
+HS0202,P0124,2025-11-28,53,20–59,Female,Santa Cruz,Purok 8,General Consultation,Walk-in,Maternal and Child Health,Follow-up Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Midwife,120,Available,29
+HS0203,P0256,2025-06-30,15,13–19,Female,San Isidro,Purok 7,Child Health,Scheduled,Family Planning,New Visit,No,Yes,No,No,No,No,No,No,Referred,Doctor,16,Limited,53
+HS0204,P0198,2025-09-13,15,13–19,Female,New Visayas,Purok 2,Nutrition,Follow-up,Nutrition,Follow-up Visit,Yes,Yes,No,No,No,No,Yes,No,Not Referred,Midwife,119,Available,41
+HS0205,P0169,2025-06-16,11,6–12,Male,Poblacion,Purok 3,Family Planning,Follow-up,Nutrition,New Visit,No,Yes,Yes,No,No,No,No,No,Not Referred,Doctor,9,Limited,53
+HS0206,P0234,2025-04-08,49,20–59,Male,San Isidro,Purok 6,Nutrition,Walk-in,Maternal and Child Health,New Visit,Yes,No,No,No,No,No,No,No,Not Referred,BHW,64,Available,44
+HS0207,P0134,2025-10-06,1,0–5,Male,Santa Cruz,Purok 8,Maternal Care,Scheduled,Nutrition,New Visit,Yes,No,No,Yes,No,No,No,No,Not Referred,Doctor,53,Available,54
+HS0208,P0187,2025-12-20,49,20–59,Female,San Isidro,Purok 7,General Consultation,Scheduled,Family Planning,New Visit,Yes,Yes,No,No,No,No,Yes,No,Not Referred,Doctor,71,Available,44
+HS0209,P0074,2025-04-07,41,20–59,Female,Santa Cruz,Purok 4,Family Planning,Follow-up,Maternal and Child Health,New Visit,Yes,Yes,Yes,Yes,No,No,No,No,Not Referred,Midwife,55,Available,44
+HS0210,P0250,2025-10-12,40,20–59,Female,New Visayas,Purok 2,Maternal Care,Scheduled,Primary Care,Follow-up Visit,Yes,No,No,No,No,Yes,No,No,Not Referred,Nurse,109,Unavailable,54
+HS0211,P0162,2025-04-06,58,20–59,Female,Poblacion,Purok 8,Maternal Care,Walk-in,Primary Care,Follow-up Visit,Yes,No,No,No,Yes,No,Yes,No,Not Referred,BHW,6,Available,44
+HS0212,P0203,2025-09-19,45,20–59,Female,Poblacion,Purok 3,Immunization,Follow-up,Primary Care,Follow-up Visit,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Not Referred,Nurse,119,Available,41
+HS0213,P0120,2025-10-15,62,60+,Female,New Visayas,Purok 3,Maternal Care,Follow-up,Maternal and Child Health,New Visit,No,No,No,No,No,Yes,No,No,Not Referred,BHW,84,Available,54
+HS0214,P0225,2025-06-14,65,60+,Female,San Roque,Purok 8,General Consultation,Scheduled,Nutrition,Follow-up Visit,No,Yes,No,No,No,No,No,No,Not Referred,Doctor,95,Available,53
+HS0215,P0020,2025-09-26,79,60+,Male,San Roque,Purok 5,Child Health,Walk-in,Family Planning,New Visit,No,Yes,No,Yes,No,Yes,No,No,Referred,Nurse,21,Available,41
+HS0216,P0030,2025-04-10,68,60+,Female,San Roque,Purok 3,General Consultation,Scheduled,Primary Care,New Visit,Yes,Yes,Yes,Yes,Yes,No,No,No,Not Referred,Midwife,12,Limited,44
+HS0217,P0132,2025-01-29,45,20–59,Male,San Roque,Purok 1,Child Health,Follow-up,Family Planning,New Visit,No,No,No,Yes,No,No,No,No,Not Referred,Midwife,51,Available,35
+HS0218,P0190,2025-02-05,42,20–59,Female,Santa Cruz,Purok 4,Family Planning,Follow-up,Nutrition,New Visit,No,Yes,Yes,No,No,Yes,No,No,Not Referred,Nurse,42,Limited,50
+HS0219,P0210,2025-06-13,21,20–59,Female,San Roque,Purok 8,Immunization,Scheduled,Primary Care,Follow-up Visit,Yes,Yes,No,No,Yes,No,No,No,Not Referred,Nurse,95,Available,53
+HS0220,P0114,2025-11-26,51,20–59,Female,Poblacion,Purok 4,Immunization,Walk-in,Maternal and Child Health,New Visit,No,Yes,Yes,Yes,No,Yes,No,No,Not Referred,Doctor,109,Available,29
+HS0221,P0169,2025-02-16,12,6–12,Female,Santa Cruz,Purok 6,General Consultation,Scheduled,Maternal and Child Health,New Visit,No,Yes,No,No,No,No,No,No,Not Referred,Doctor,54,Available,50
+HS0222,P0144,2025-06-16,80,60+,Female,Santa Cruz,Purok 3,Nutrition,Follow-up,Family Planning,Follow-up Visit,Yes,No,Yes,No,Yes,Yes,Yes,No,Not Referred,Nurse,94,Available,53
+HS0223,P0250,2025-09-14,72,60+,Female,Poblacion,Purok 7,Child Health,Follow-up,Family Planning,New Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Doctor,11,Available,41
+HS0224,P0170,2025-03-15,11,6–12,Male,San Isidro,Purok 7,Immunization,Walk-in,Family Planning,Follow-up Visit,Yes,Yes,Yes,Yes,No,No,No,No,Not Referred,BHW,91,Available,37
+HS0225,P0108,2025-09-21,67,60+,Female,Santa Cruz,Purok 5,General Consultation,Walk-in,Nutrition,New Visit,Yes,No,Yes,No,No,No,No,Yes,Not Referred,Doctor,16,Limited,41
+HS0226,P0252,2025-04-22,10,6–12,Male,Santa Cruz,Purok 7,General Consultation,Scheduled,Maternal and Child Health,Follow-up Visit,No,No,No,No,No,Yes,No,Yes,Referred,BHW,82,Limited,44
+HS0227,P0028,2025-10-23,62,60+,Female,Poblacion,Purok 5,Immunization,Walk-in,Maternal and Child Health,Follow-up Visit,No,Yes,Yes,No,No,No,No,No,Not Referred,Nurse,49,Limited,54
+HS0228,P0256,2025-07-31,8,6–12,Female,Poblacion,Purok 4,Nutrition,Follow-up,Family Planning,Follow-up Visit,No,No,Yes,Yes,Yes,No,No,No,Not Referred,BHW,53,Unavailable,42
+HS0229,P0040,2025-07-19,42,20–59,Female,San Roque,Purok 6,Child Health,Walk-in,Primary Care,Follow-up Visit,Yes,No,No,No,No,No,No,No,Not Referred,Nurse,37,Limited,42
+HS0230,P0075,2025-03-06,56,20–59,Female,San Roque,Purok 7,General Consultation,Scheduled,Maternal and Child Health,Follow-up Visit,Yes,No,No,No,No,No,No,No,Not Referred,Midwife,51,Available,37
+HS0231,P0213,2025-06-19,62,60+,Male,New Visayas,Purok 7,Family Planning,Follow-up,Primary Care,Follow-up Visit,No,No,Yes,No,No,Yes,No,No,Not Referred,Midwife,106,Available,53
+HS0232,P0191,2025-11-09,36,20–59,Male,San Roque,Purok 2,Immunization,Follow-up,Maternal and Child Health,New Visit,Yes,No,No,No,No,Yes,No,No,Not Referred,Midwife,98,Limited,29
+HS0233,P0252,2025-01-08,79,60+,Male,New Visayas,Purok 6,Family Planning,Follow-up,Maternal and Child Health,New Visit,No,Yes,No,No,No,No,No,No,Not Referred,BHW,44,Unavailable,35
+HS0234,P0195,2025-10-04,66,60+,Female,San Isidro,Purok 1,General Consultation,Walk-in,Primary Care,Follow-up Visit,No,Yes,No,Yes,Yes,No,No,No,Not Referred,Midwife,39,Unavailable,54
+HS0235,P0165,2025-06-29,18,13–19,Female,San Roque,Purok 5,Maternal Care,Follow-up,Maternal and Child Health,New Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,BHW,64,Limited,53
+HS0236,P0090,2025-09-20,58,20–59,Male,Poblacion,Purok 5,Nutrition,Scheduled,Family Planning,New Visit,No,Yes,Yes,No,No,No,No,No,Not Referred,BHW,84,Available,41
+HS0237,P0002,2025-08-31,63,60+,Female,San Roque,Purok 3,General Consultation,Walk-in,Nutrition,New Visit,Yes,No,No,No,No,No,Yes,No,Not Referred,Nurse,26,Unavailable,38
+HS0238,P0033,2025-06-07,29,20–59,Female,Poblacion,Purok 8,Child Health,Scheduled,Family Planning,New Visit,Yes,Yes,No,Yes,Yes,Yes,No,No,Referred,BHW,89,Unavailable,53
+HS0239,P0078,2025-04-23,63,60+,Female,San Roque,Purok 8,Nutrition,Scheduled,Family Planning,New Visit,Yes,Yes,No,No,No,No,No,Yes,Referred,BHW,115,Available,44
+HS0240,P0011,2025-08-17,77,60+,Male,San Isidro,Purok 1,General Consultation,Scheduled,Family Planning,Follow-up Visit,Yes,No,No,No,Yes,No,No,No,Referred,BHW,102,Limited,38
+HS0241,P0132,2025-02-21,70,60+,Male,Poblacion,Purok 2,General Consultation,Walk-in,Maternal and Child Health,Follow-up Visit,Yes,No,No,No,Yes,No,Yes,No,Not Referred,Nurse,68,Available,50
+HS0242,P0202,2025-08-02,65,60+,Male,Poblacion,Purok 2,Child Health,Scheduled,Family Planning,Follow-up Visit,No,No,No,No,No,No,No,No,Not Referred,Nurse,42,Unavailable,38
+HS0243,P0250,2025-02-04,54,20–59,Male,San Roque,Purok 8,General Consultation,Scheduled,Family Planning,New Visit,No,Yes,Yes,No,No,No,No,No,Not Referred,Midwife,42,Available,50
+HS0244,P0127,2025-08-26,23,20–59,Female,New Visayas,Purok 5,General Consultation,Walk-in,Family Planning,New Visit,Yes,Yes,No,Yes,No,No,No,No,Not Referred,BHW,91,Limited,38
+HS0245,P0227,2025-08-18,68,60+,Male,Poblacion,Purok 6,Immunization,Follow-up,Maternal and Child Health,Follow-up Visit,No,No,No,No,No,No,No,No,Not Referred,BHW,57,Available,38
+HS0246,P0256,2025-01-31,31,20–59,Female,San Roque,Purok 7,Child Health,Walk-in,Primary Care,New Visit,No,Yes,Yes,No,No,No,No,Yes,Not Referred,Doctor,17,Available,35
+HS0247,P0223,2025-10-04,46,20–59,Male,San Isidro,Purok 7,General Consultation,Follow-up,Nutrition,Follow-up Visit,Yes,Yes,Yes,No,Yes,No,No,No,Not Referred,Midwife,83,Available,54
+HS0248,P0121,2025-06-01,27,20–59,Female,New Visayas,Purok 1,General Consultation,Walk-in,Family Planning,New Visit,Yes,No,No,No,No,No,No,No,Not Referred,BHW,21,Available,53
+HS0249,P0085,2025-10-15,27,20–59,Male,San Roque,Purok 2,Family Planning,Follow-up,Family Planning,Follow-up Visit,Yes,Yes,No,No,No,Yes,No,No,Not Referred,Nurse,119,Available,54
+HS0250,P0254,2025-01-16,14,13–19,Female,New Visayas,Purok 4,Immunization,Scheduled,Nutrition,New Visit,No,No,Yes,No,No,No,No,No,Not Referred,Doctor,53,Unavailable,35
+HS0251,P0063,2025-03-07,82,60+,Female,San Isidro,Purok 3,Family Planning,Walk-in,Primary Care,Follow-up Visit,No,Yes,No,Yes,Yes,No,No,No,Not Referred,Doctor,44,Available,37
+HS0252,P0107,2025-06-30,13,13–19,Female,Poblacion,Purok 6,Immunization,Walk-in,Maternal and Child Health,Follow-up Visit,Yes,No,No,No,No,No,Yes,No,Not Referred,Midwife,11,Limited,53
+HS0253,P0020,2025-03-10,8,6–12,Female,San Roque,Purok 2,Nutrition,Follow-up,Nutrition,New Visit,No,No,No,No,No,Yes,No,No,Not Referred,Midwife,24,Available,37
+HS0254,P0206,2025-05-01,80,60+,Female,Santa Cruz,Purok 3,Maternal Care,Follow-up,Nutrition,Follow-up Visit,Yes,No,No,No,Yes,No,Yes,No,Not Referred,Midwife,114,Available,33
+HS0255,P0169,2025-08-30,48,20–59,Male,New Visayas,Purok 2,General Consultation,Walk-in,Maternal and Child Health,New Visit,No,Yes,No,Yes,Yes,No,Yes,No,Not Referred,BHW,67,Limited,38
+HS0256,P0022,2025-02-22,38,20–59,Female,New Visayas,Purok 2,Family Planning,Scheduled,Maternal and Child Health,Follow-up Visit,No,No,Yes,No,No,No,No,Yes,Not Referred,BHW,109,Available,50
+HS0257,P0058,2025-09-05,63,60+,Male,New Visayas,Purok 2,Immunization,Scheduled,Primary Care,Follow-up Visit,No,No,No,No,No,No,No,No,Not Referred,Nurse,115,Available,41
+HS0258,P0144,2025-02-07,33,20–59,Female,Santa Cruz,Purok 2,General Consultation,Walk-in,Maternal and Child Health,New Visit,Yes,No,Yes,Yes,No,No,No,Yes,Referred,Nurse,10,Limited,50
+HS0259,P0140,2025-03-05,11,6–12,Male,San Isidro,Purok 5,General Consultation,Scheduled,Nutrition,New Visit,Yes,Yes,Yes,No,No,No,No,No,Referred,Nurse,49,Limited,37
+HS0260,P0208,2025-08-03,63,60+,Female,San Roque,Purok 4,Child Health,Follow-up,Primary Care,Follow-up Visit,No,Yes,No,No,No,No,No,No,Not Referred,Nurse,102,Available,38
+HS0261,P0069,2025-10-17,15,13–19,Male,Poblacion,Purok 4,General Consultation,Follow-up,Family Planning,New Visit,Yes,Yes,No,No,No,Yes,No,No,Referred,Doctor,62,Unavailable,54
+HS0262,P0240,2025-03-04,48,20–59,Male,San Roque,Purok 4,General Consultation,Follow-up,Primary Care,Follow-up Visit,Yes,Yes,Yes,No,No,No,No,No,Not Referred,Nurse,64,Available,37
+HS0263,P0116,2025-04-20,81,60+,Female,San Isidro,Purok 6,General Consultation,Walk-in,Nutrition,Follow-up Visit,Yes,No,No,No,Yes,No,Yes,No,Referred,Doctor,71,Available,44
+HS0264,P0214,2025-12-04,80,60+,Male,Poblacion,Purok 7,Immunization,Walk-in,Maternal and Child Health,Follow-up Visit,No,No,Yes,Yes,No,No,No,No,Not Referred,Nurse,86,Available,44
+HS0265,P0062,2025-12-28,31,20–59,Female,San Isidro,Purok 5,Immunization,Scheduled,Family Planning,New Visit,Yes,No,No,Yes,Yes,Yes,Yes,No,Not Referred,Doctor,113,Available,44
+HS0266,P0010,2025-08-01,67,60+,Female,San Roque,Purok 6,Immunization,Walk-in,Family Planning,Follow-up Visit,No,No,No,No,No,No,Yes,No,Not Referred,BHW,107,Available,38
+HS0267,P0015,2025-06-13,53,20–59,Male,San Isidro,Purok 6,General Consultation,Scheduled,Nutrition,Follow-up Visit,No,No,No,No,No,No,Yes,No,Not Referred,Midwife,77,Limited,53
+HS0268,P0097,2025-05-07,41,20–59,Male,New Visayas,Purok 6,General Consultation,Walk-in,Nutrition,New Visit,No,Yes,No,No,No,No,No,No,Referred,Midwife,71,Available,33
+HS0269,P0247,2025-08-12,12,6–12,Female,San Roque,Purok 2,Maternal Care,Walk-in,Nutrition,New Visit,No,Yes,Yes,No,No,Yes,No,No,Referred,Doctor,46,Available,38
+HS0270,P0013,2025-08-04,32,20–59,Female,New Visayas,Purok 8,Immunization,Walk-in,Nutrition,New Visit,Yes,No,No,Yes,No,No,No,No,Not Referred,Midwife,18,Available,38
+HS0271,P0096,2025-04-18,56,20–59,Male,Santa Cruz,Purok 2,Maternal Care,Walk-in,Primary Care,New Visit,No,Yes,No,Yes,No,No,No,No,Not Referred,Midwife,87,Available,44
+HS0272,P0029,2025-01-09,84,60+,Male,Poblacion,Purok 4,General Consultation,Follow-up,Maternal and Child Health,Follow-up Visit,No,Yes,Yes,No,No,No,No,No,Not Referred,BHW,5,Available,35
+HS0273,P0242,2025-02-25,1,0–5,Male,San Isidro,Purok 6,General Consultation,Walk-in,Primary Care,New Visit,No,No,No,No,No,No,Yes,Yes,Not Referred,Nurse,85,Unavailable,50
+HS0274,P0175,2025-12-16,62,60+,Female,Santa Cruz,Purok 4,General Consultation,Follow-up,Maternal and Child Health,Follow-up Visit,No,No,No,No,No,No,No,No,Not Referred,Doctor,62,Available,44
+HS0275,P0198,2025-06-02,72,60+,Male,San Roque,Purok 2,Immunization,Walk-in,Nutrition,New Visit,No,Yes,No,No,No,No,No,No,Referred,BHW,96,Available,53
+HS0276,P0185,2025-06-26,81,60+,Female,San Isidro,Purok 8,Immunization,Walk-in,Primary Care,New Visit,No,Yes,No,No,No,No,No,No,Not Referred,Midwife,115,Available,53
+HS0277,P0171,2025-06-20,37,20–59,Male,San Roque,Purok 1,Family Planning,Scheduled,Primary Care,New Visit,No,Yes,No,No,No,No,Yes,No,Not Referred,Nurse,69,Available,53
+HS0278,P0201,2025-10-13,11,6–12,Female,New Visayas,Purok 2,Immunization,Follow-up,Family Planning,Follow-up Visit,Yes,No,No,No,No,No,Yes,Yes,Not Referred,Midwife,71,Limited,54
+HS0279,P0003,2025-01-24,24,20–59,Male,San Isidro,Purok 8,Maternal Care,Walk-in,Maternal and Child Health,Follow-up Visit,Yes,No,No,Yes,No,No,No,No,Not Referred,Nurse,61,Unavailable,35
+HS0280,P0225,2025-01-31,73,60+,Female,Poblacion,Purok 6,Maternal Care,Walk-in,Primary Care,New Visit,Yes,No,No,No,Yes,No,No,Yes,Not Referred,Midwife,48,Available,35
+HS0281,P0192,2025-04-11,75,60+,Female,San Isidro,Purok 1,General Consultation,Follow-up,Nutrition,Follow-up Visit,No,No,No,No,Yes,No,No,No,Referred,BHW,15,Available,44
+HS0282,P0192,2025-06-27,55,20–59,Male,New Visayas,Purok 7,Immunization,Scheduled,Nutrition,New Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Nurse,8,Available,53
+HS0283,P0102,2025-09-02,11,6–12,Female,Santa Cruz,Purok 8,General Consultation,Scheduled,Family Planning,New Visit,Yes,No,No,No,Yes,No,Yes,No,Not Referred,Midwife,88,Available,41
+HS0284,P0208,2025-06-29,11,6–12,Male,New Visayas,Purok 1,Immunization,Follow-up,Family Planning,New Visit,No,Yes,No,No,No,No,Yes,Yes,Not Referred,Midwife,111,Available,53
+HS0285,P0099,2025-06-11,41,20–59,Female,New Visayas,Purok 4,General Consultation,Follow-up,Family Planning,Follow-up Visit,Yes,Yes,Yes,No,No,No,No,No,Not Referred,Midwife,11,Available,53
+HS0286,P0013,2025-12-09,51,20–59,Male,Poblacion,Purok 4,Child Health,Scheduled,Nutrition,Follow-up Visit,No,No,No,Yes,Yes,No,No,No,Not Referred,Midwife,42,Limited,44
+HS0287,P0236,2025-02-28,3,0–5,Female,San Isidro,Purok 2,Nutrition,Scheduled,Maternal and Child Health,Follow-up Visit,No,No,No,No,No,No,No,No,Referred,Midwife,75,Available,50
+HS0288,P0061,2025-07-28,59,20–59,Female,Poblacion,Purok 2,General Consultation,Walk-in,Family Planning,New Visit,Yes,Yes,No,No,Yes,No,No,No,Not Referred,Doctor,86,Available,42
+HS0289,P0027,2025-07-17,47,20–59,Female,Poblacion,Purok 2,Maternal Care,Walk-in,Maternal and Child Health,New Visit,Yes,Yes,No,Yes,No,No,No,No,Not Referred,BHW,90,Available,42
+HS0290,P0162,2025-06-22,2,0–5,Female,New Visayas,Purok 2,Child Health,Scheduled,Maternal and Child Health,Follow-up Visit,No,Yes,No,No,No,Yes,No,No,Not Referred,BHW,85,Limited,53
+HS0291,P0061,2025-10-22,9,6–12,Female,New Visayas,Purok 4,General Consultation,Walk-in,Family Planning,New Visit,No,No,No,Yes,No,No,No,No,Not Referred,BHW,14,Available,54
+HS0292,P0223,2025-04-08,39,20–59,Male,Poblacion,Purok 4,Child Health,Follow-up,Family Planning,Follow-up Visit,No,No,No,Yes,Yes,No,Yes,No,Not Referred,BHW,34,Available,44
+HS0293,P0115,2025-12-15,62,60+,Male,Santa Cruz,Purok 2,Maternal Care,Follow-up,Maternal and Child Health,Follow-up Visit,No,Yes,Yes,No,No,No,No,No,Referred,Nurse,59,Limited,44
+HS0294,P0002,2025-05-02,71,60+,Male,San Roque,Purok 3,Nutrition,Walk-in,Nutrition,New Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Nurse,12,Available,33
+HS0295,P0247,2025-07-18,37,20–59,Female,Poblacion,Purok 2,Nutrition,Scheduled,Family Planning,Follow-up Visit,No,Yes,No,No,No,No,No,No,Not Referred,Doctor,44,Unavailable,42
+HS0296,P0134,2025-07-10,26,20–59,Female,New Visayas,Purok 7,General Consultation,Walk-in,Family Planning,Follow-up Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Nurse,49,Available,42
+HS0297,P0069,2025-11-07,83,60+,Female,New Visayas,Purok 2,Immunization,Scheduled,Primary Care,New Visit,Yes,Yes,No,No,No,No,No,Yes,Not Referred,Doctor,118,Available,29
+HS0298,P0176,2025-06-10,39,20–59,Male,San Roque,Purok 8,Maternal Care,Walk-in,Nutrition,Follow-up Visit,No,Yes,No,No,No,No,Yes,No,Not Referred,BHW,41,Unavailable,53
+HS0299,P0138,2025-04-14,27,20–59,Male,Santa Cruz,Purok 5,General Consultation,Scheduled,Primary Care,Follow-up Visit,Yes,Yes,No,No,Yes,No,No,No,Not Referred,Midwife,117,Available,44
+HS0300,P0008,2025-01-08,38,20–59,Female,San Isidro,Purok 7,General Consultation,Scheduled,Family Planning,New Visit,No,No,No,No,No,No,No,No,Not Referred,BHW,86,Available,35
+HS0301,P0197,2025-05-13,2,0–5,Male,Santa Cruz,Purok 6,Nutrition,Scheduled,Primary Care,Follow-up Visit,No,No,No,Yes,No,No,No,No,Not Referred,BHW,85,Available,33
+HS0302,P0104,2025-10-29,26,20–59,Female,San Roque,Purok 3,General Consultation,Scheduled,Family Planning,New Visit,Yes,Yes,No,No,No,Yes,No,No,Not Referred,Doctor,100,Limited,54
+HS0303,P0182,2025-01-04,44,20–59,Female,New Visayas,Purok 5,Immunization,Walk-in,Primary Care,Follow-up Visit,No,No,No,Yes,No,No,No,No,Not Referred,Nurse,102,Limited,35
+HS0304,P0232,2025-11-24,79,60+,Female,Poblacion,Purok 3,Family Planning,Follow-up,Maternal and Child Health,Follow-up Visit,No,Yes,No,No,Yes,No,No,Yes,Not Referred,Nurse,30,Available,29
+HS0305,P0159,2025-07-18,63,60+,Female,Poblacion,Purok 1,General Consultation,Follow-up,Primary Care,Follow-up Visit,Yes,No,No,No,No,No,Yes,No,Not Referred,Midwife,53,Unavailable,42
+HS0306,P0174,2025-02-21,67,60+,Male,New Visayas,Purok 3,Immunization,Follow-up,Family Planning,New Visit,No,Yes,No,No,No,No,Yes,No,Not Referred,Nurse,66,Available,50
+HS0307,P0066,2025-04-21,47,20–59,Male,San Isidro,Purok 3,Nutrition,Scheduled,Maternal and Child Health,Follow-up Visit,Yes,No,No,No,No,No,Yes,No,Not Referred,Doctor,118,Available,44
+HS0308,P0062,2025-07-22,10,6–12,Female,San Isidro,Purok 2,Immunization,Follow-up,Nutrition,New Visit,No,Yes,No,No,No,No,No,No,Not Referred,Doctor,9,Available,42
+HS0309,P0108,2025-04-26,34,20–59,Female,Santa Cruz,Purok 1,General Consultation,Scheduled,Primary Care,New Visit,Yes,No,No,Yes,No,No,No,No,Not Referred,Midwife,60,Available,44
+HS0310,P0221,2025-02-09,85,60+,Male,Poblacion,Purok 8,General Consultation,Follow-up,Maternal and Child Health,New Visit,No,Yes,No,No,Yes,Yes,No,No,Not Referred,Doctor,29,Limited,50
+HS0311,P0136,2025-09-01,4,0–5,Male,San Roque,Purok 5,Nutrition,Walk-in,Family Planning,Follow-up Visit,No,No,No,No,Yes,No,No,No,Not Referred,BHW,28,Available,41
+HS0312,P0091,2025-09-03,75,60+,Male,San Isidro,Purok 4,General Consultation,Walk-in,Family Planning,New Visit,No,Yes,No,Yes,Yes,No,No,No,Referred,Midwife,93,Available,41
+HS0313,P0202,2025-02-13,59,20–59,Female,Poblacion,Purok 8,Immunization,Scheduled,Primary Care,New Visit,Yes,No,Yes,No,No,Yes,Yes,Yes,Not Referred,Midwife,28,Available,50
+HS0314,P0222,2025-04-13,25,20–59,Male,New Visayas,Purok 2,General Consultation,Scheduled,Maternal and Child Health,Follow-up Visit,No,Yes,No,No,Yes,No,No,No,Referred,BHW,97,Limited,44
+HS0315,P0234,2025-03-31,67,60+,Female,Poblacion,Purok 4,Immunization,Follow-up,Maternal and Child Health,New Visit,Yes,No,Yes,Yes,No,No,No,No,Not Referred,Doctor,120,Unavailable,37
+HS0316,P0078,2025-08-29,72,60+,Male,Poblacion,Purok 7,Nutrition,Walk-in,Nutrition,New Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Doctor,95,Available,38
+HS0317,P0184,2025-09-24,4,0–5,Female,Santa Cruz,Purok 6,Immunization,Follow-up,Nutrition,New Visit,No,No,No,No,No,No,No,No,Not Referred,BHW,24,Available,41
+HS0318,P0153,2025-09-23,10,6–12,Male,New Visayas,Purok 4,Nutrition,Walk-in,Primary Care,New Visit,No,No,No,Yes,No,No,No,No,Not Referred,Doctor,21,Available,41
+HS0319,P0117,2025-12-09,57,20–59,Female,Poblacion,Purok 3,General Consultation,Scheduled,Family Planning,Follow-up Visit,No,No,No,No,No,No,No,No,Not Referred,Doctor,55,Available,44
+HS0320,P0103,2025-10-08,85,60+,Female,Santa Cruz,Purok 1,Immunization,Follow-up,Primary Care,New Visit,Yes,Yes,Yes,No,No,No,Yes,No,Not Referred,Midwife,68,Unavailable,54
+HS0321,P0030,2025-04-28,3,0–5,Male,San Roque,Purok 1,Family Planning,Scheduled,Maternal and Child Health,New Visit,No,Yes,No,No,No,Yes,No,No,Not Referred,BHW,95,Available,44
+HS0322,P0072,2025-02-09,57,20–59,Male,New Visayas,Purok 2,Immunization,Follow-up,Family Planning,Follow-up Visit,No,Yes,No,No,No,Yes,Yes,No,Not Referred,BHW,54,Available,50
+HS0323,P0143,2025-08-13,12,6–12,Female,Poblacion,Purok 7,General Consultation,Follow-up,Nutrition,Follow-up Visit,No,No,No,Yes,No,No,Yes,No,Not Referred,Nurse,24,Available,38
+HS0324,P0230,2025-12-01,56,20–59,Male,New Visayas,Purok 6,Family Planning,Follow-up,Maternal and Child Health,Follow-up Visit,Yes,No,Yes,No,No,No,No,No,Not Referred,Doctor,120,Available,44
+HS0325,P0225,2025-12-22,53,20–59,Male,Santa Cruz,Purok 4,Immunization,Scheduled,Family Planning,Follow-up Visit,No,Yes,Yes,No,No,No,No,No,Not Referred,Doctor,109,Unavailable,44
+HS0326,P0049,2025-03-26,8,6–12,Female,New Visayas,Purok 7,Maternal Care,Scheduled,Maternal and Child Health,Follow-up Visit,No,No,No,Yes,No,Yes,No,No,Not Referred,Midwife,80,Available,37
+HS0327,P0176,2025-03-28,58,20–59,Female,San Isidro,Purok 2,Nutrition,Walk-in,Nutrition,New Visit,No,Yes,No,No,No,No,No,No,Not Referred,Midwife,85,Available,37
+HS0328,P0022,2025-01-14,77,60+,Female,New Visayas,Purok 2,General Consultation,Scheduled,Primary Care,Follow-up Visit,Yes,No,No,Yes,Yes,No,No,No,Not Referred,Doctor,113,Available,35
+HS0329,P0175,2025-02-21,74,60+,Male,Santa Cruz,Purok 4,General Consultation,Follow-up,Primary Care,Follow-up Visit,Yes,Yes,Yes,No,No,No,Yes,No,Referred,Doctor,60,Unavailable,50
+HS0330,P0089,2025-07-22,3,0–5,Female,Poblacion,Purok 8,General Consultation,Scheduled,Maternal and Child Health,New Visit,Yes,Yes,No,Yes,No,No,No,No,Not Referred,Doctor,21,Unavailable,42
+HS0331,P0117,2025-07-19,21,20–59,Female,New Visayas,Purok 5,Immunization,Scheduled,Nutrition,New Visit,No,Yes,No,No,Yes,No,No,No,Not Referred,Nurse,75,Available,42
+HS0332,P0186,2025-05-16,21,20–59,Male,Santa Cruz,Purok 7,General Consultation,Walk-in,Family Planning,New Visit,Yes,Yes,No,No,No,No,Yes,No,Not Referred,BHW,57,Available,33
+HS0333,P0111,2025-04-24,39,20–59,Male,San Isidro,Purok 2,Child Health,Scheduled,Maternal and Child Health,Follow-up Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Nurse,97,Available,44
+HS0334,P0210,2025-10-30,13,13–19,Male,San Roque,Purok 7,General Consultation,Walk-in,Family Planning,Follow-up Visit,No,Yes,No,No,Yes,No,Yes,No,Not Referred,Midwife,94,Available,54
+HS0335,P0139,2025-06-17,73,60+,Male,San Isidro,Purok 1,Child Health,Follow-up,Nutrition,Follow-up Visit,Yes,Yes,No,No,No,No,Yes,No,Not Referred,Midwife,59,Available,53
+HS0336,P0259,2025-10-23,67,60+,Male,San Roque,Purok 2,General Consultation,Scheduled,Primary Care,New Visit,No,Yes,No,No,No,No,No,No,Not Referred,BHW,47,Limited,54
+HS0337,P0166,2025-12-18,69,60+,Male,New Visayas,Purok 5,Immunization,Walk-in,Nutrition,New Visit,No,No,No,No,No,No,No,Yes,Not Referred,Doctor,53,Unavailable,44
+HS0338,P0077,2025-04-26,17,13–19,Male,New Visayas,Purok 1,General Consultation,Walk-in,Nutrition,New Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Nurse,78,Available,44
+HS0339,P0201,2025-03-15,2,0–5,Female,San Isidro,Purok 7,Child Health,Follow-up,Maternal and Child Health,New Visit,Yes,Yes,Yes,No,No,No,No,No,Not Referred,Midwife,78,Available,37
+HS0340,P0106,2025-12-14,78,60+,Female,New Visayas,Purok 7,Immunization,Follow-up,Maternal and Child Health,Follow-up Visit,No,No,Yes,No,No,No,No,No,Not Referred,Midwife,64,Available,44
+HS0341,P0139,2025-08-20,25,20–59,Female,San Roque,Purok 5,Immunization,Follow-up,Maternal and Child Health,Follow-up Visit,Yes,No,Yes,Yes,No,No,Yes,No,Not Referred,Midwife,66,Available,38
+HS0342,P0036,2025-04-17,56,20–59,Male,Santa Cruz,Purok 3,Family Planning,Walk-in,Nutrition,Follow-up Visit,No,Yes,No,No,No,No,Yes,No,Not Referred,Midwife,120,Available,44
+HS0343,P0031,2025-08-15,78,60+,Female,Santa Cruz,Purok 1,Maternal Care,Walk-in,Nutrition,Follow-up Visit,Yes,No,No,No,No,No,No,No,Not Referred,Doctor,34,Available,38
+HS0344,P0149,2025-07-07,4,0–5,Female,San Roque,Purok 5,General Consultation,Walk-in,Maternal and Child Health,Follow-up Visit,Yes,No,Yes,Yes,No,Yes,No,No,Not Referred,Midwife,25,Unavailable,42
+HS0345,P0049,2025-11-27,1,0–5,Male,San Roque,Purok 5,Family Planning,Follow-up,Maternal and Child Health,New Visit,Yes,No,No,Yes,No,No,No,No,Not Referred,Midwife,97,Available,29
+HS0346,P0259,2025-04-04,1,0–5,Female,San Roque,Purok 7,General Consultation,Follow-up,Maternal and Child Health,New Visit,No,Yes,No,No,No,No,No,No,Not Referred,Nurse,113,Limited,44
+HS0347,P0222,2025-12-28,14,13–19,Female,New Visayas,Purok 5,General Consultation,Follow-up,Maternal and Child Health,New Visit,Yes,Yes,No,No,No,No,Yes,No,Not Referred,Doctor,75,Available,44
+HS0348,P0182,2025-12-08,5,0–5,Male,San Isidro,Purok 2,Immunization,Walk-in,Maternal and Child Health,New Visit,Yes,Yes,No,Yes,No,No,No,No,Not Referred,Nurse,51,Available,44
+HS0349,P0191,2025-03-07,70,60+,Male,San Isidro,Purok 1,General Consultation,Walk-in,Maternal and Child Health,New Visit,Yes,No,No,No,No,No,No,Yes,Not Referred,Midwife,45,Available,37
+HS0350,P0155,2025-03-02,52,20–59,Female,San Isidro,Purok 7,General Consultation,Follow-up,Nutrition,New Visit,Yes,No,No,No,No,No,Yes,No,Referred,Doctor,59,Unavailable,37
+HS0351,P0016,2025-07-14,84,60+,Female,Poblacion,Purok 2,Child Health,Follow-up,Primary Care,Follow-up Visit,Yes,No,No,No,No,No,No,Yes,Not Referred,Nurse,11,Available,42
+HS0352,P0102,2025-01-17,69,60+,Female,San Isidro,Purok 8,General Consultation,Follow-up,Nutrition,New Visit,No,No,No,No,No,Yes,No,Yes,Not Referred,Midwife,66,Available,35
+HS0353,P0129,2025-04-20,82,60+,Male,Poblacion,Purok 1,Family Planning,Walk-in,Primary Care,Follow-up Visit,No,Yes,No,No,Yes,No,No,No,Not Referred,Doctor,36,Limited,44
+HS0354,P0238,2025-06-08,21,20–59,Male,Poblacion,Purok 6,Nutrition,Walk-in,Maternal and Child Health,Follow-up Visit,Yes,Yes,No,No,No,No,No,No,Referred,BHW,35,Limited,53
+HS0355,P0057,2025-12-20,25,20–59,Female,Santa Cruz,Purok 8,Maternal Care,Walk-in,Family Planning,Follow-up Visit,No,No,No,No,No,No,No,No,Not Referred,Doctor,70,Available,44
+HS0356,P0129,2025-12-29,73,60+,Male,Poblacion,Purok 4,Child Health,Follow-up,Family Planning,Follow-up Visit,No,No,Yes,No,No,No,No,Yes,Referred,Midwife,116,Available,44
+HS0357,P0090,2025-02-25,21,20–59,Female,San Roque,Purok 1,Child Health,Follow-up,Nutrition,New Visit,No,Yes,No,No,Yes,Yes,No,No,Not Referred,Nurse,28,Available,50
+HS0358,P0035,2025-11-22,5,0–5,Female,Santa Cruz,Purok 8,Nutrition,Scheduled,Nutrition,Follow-up Visit,No,Yes,No,Yes,No,No,Yes,No,Not Referred,Doctor,110,Limited,29
+HS0359,P0027,2025-02-03,57,20–59,Male,Santa Cruz,Purok 2,General Consultation,Walk-in,Primary Care,New Visit,Yes,No,No,Yes,No,No,No,Yes,Not Referred,BHW,65,Available,50
+HS0360,P0095,2025-10-01,69,60+,Female,San Roque,Purok 5,General Consultation,Follow-up,Maternal and Child Health,Follow-up Visit,No,Yes,No,No,No,No,No,Yes,Not Referred,BHW,117,Available,54
+HS0361,P0022,2025-11-05,83,60+,Female,Poblacion,Purok 8,Immunization,Walk-in,Nutrition,New Visit,No,Yes,No,No,Yes,Yes,Yes,No,Not Referred,BHW,49,Available,29
+HS0362,P0018,2025-11-22,79,60+,Female,New Visayas,Purok 6,Maternal Care,Follow-up,Family Planning,New Visit,No,No,No,No,No,No,No,No,Not Referred,BHW,120,Available,29
+HS0363,P0091,2025-03-23,11,6–12,Male,New Visayas,Purok 1,General Consultation,Follow-up,Nutrition,Follow-up Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Doctor,81,Unavailable,37
+HS0364,P0053,2025-11-23,66,60+,Male,Santa Cruz,Purok 7,Maternal Care,Follow-up,Family Planning,Follow-up Visit,No,Yes,No,No,No,No,No,Yes,Not Referred,Doctor,82,Limited,29
+HS0365,P0144,2025-02-12,72,60+,Male,Poblacion,Purok 2,General Consultation,Follow-up,Maternal and Child Health,New Visit,No,No,No,No,Yes,No,No,No,Not Referred,Doctor,70,Available,50
+HS0366,P0005,2025-07-09,60,60+,Female,Poblacion,Purok 6,Nutrition,Scheduled,Primary Care,Follow-up Visit,No,Yes,No,No,No,No,No,No,Not Referred,Doctor,57,Unavailable,42
+HS0367,P0079,2025-06-21,70,60+,Female,San Isidro,Purok 5,General Consultation,Scheduled,Primary Care,New Visit,Yes,No,No,Yes,No,No,No,No,Not Referred,Doctor,65,Available,53
+HS0368,P0118,2025-04-26,72,60+,Male,Poblacion,Purok 3,General Consultation,Walk-in,Nutrition,Follow-up Visit,Yes,Yes,No,No,No,No,Yes,No,Not Referred,Midwife,103,Available,44
+HS0369,P0250,2025-01-09,38,20–59,Female,New Visayas,Purok 4,General Consultation,Follow-up,Nutrition,New Visit,No,Yes,No,No,Yes,No,No,No,Not Referred,BHW,96,Available,35
+HS0370,P0165,2025-10-09,4,0–5,Male,San Isidro,Purok 1,General Consultation,Follow-up,Maternal and Child Health,New Visit,Yes,Yes,No,No,No,Yes,Yes,No,Not Referred,Midwife,7,Limited,54
+HS0371,P0229,2025-05-03,39,20–59,Male,San Isidro,Purok 8,General Consultation,Walk-in,Family Planning,New Visit,Yes,No,No,Yes,No,No,Yes,No,Not Referred,Nurse,85,Available,33
+HS0372,P0089,2025-08-30,18,13–19,Female,New Visayas,Purok 2,General Consultation,Follow-up,Nutrition,New Visit,No,Yes,No,No,No,No,No,No,Referred,Nurse,101,Available,38
+HS0373,P0117,2025-05-30,10,6–12,Male,New Visayas,Purok 3,General Consultation,Walk-in,Maternal and Child Health,New Visit,No,No,No,No,No,No,No,Yes,Not Referred,BHW,91,Available,33
+HS0374,P0109,2025-05-17,11,6–12,Female,San Isidro,Purok 5,General Consultation,Scheduled,Primary Care,New Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Midwife,62,Available,33
+HS0375,P0230,2025-11-20,60,60+,Female,San Isidro,Purok 6,Immunization,Walk-in,Nutrition,New Visit,Yes,Yes,No,Yes,No,Yes,Yes,Yes,Not Referred,Nurse,43,Unavailable,29
+HS0376,P0249,2025-02-04,43,20–59,Female,San Roque,Purok 5,Immunization,Scheduled,Nutrition,New Visit,Yes,No,Yes,No,Yes,No,No,No,Not Referred,Nurse,83,Available,50
+HS0377,P0250,2025-09-26,46,20–59,Female,Santa Cruz,Purok 5,General Consultation,Scheduled,Primary Care,New Visit,Yes,No,No,No,No,No,No,No,Not Referred,Midwife,81,Available,41
+HS0378,P0195,2025-09-30,64,60+,Male,New Visayas,Purok 5,General Consultation,Scheduled,Maternal and Child Health,New Visit,Yes,No,No,No,Yes,No,Yes,No,Not Referred,Midwife,48,Available,41
+HS0379,P0131,2025-05-19,47,20–59,Male,New Visayas,Purok 7,General Consultation,Follow-up,Maternal and Child Health,Follow-up Visit,No,Yes,No,Yes,No,Yes,No,No,Not Referred,Nurse,52,Available,33
+HS0380,P0141,2025-04-06,54,20–59,Male,New Visayas,Purok 4,General Consultation,Follow-up,Nutrition,Follow-up Visit,No,Yes,No,No,No,No,Yes,No,Not Referred,BHW,47,Available,44
+HS0381,P0254,2025-01-02,8,6–12,Male,Poblacion,Purok 7,General Consultation,Scheduled,Primary Care,New Visit,Yes,No,No,No,No,No,No,No,Not Referred,Nurse,10,Available,35
+HS0382,P0074,2025-12-08,73,60+,Female,San Isidro,Purok 7,Child Health,Follow-up,Family Planning,Follow-up Visit,Yes,Yes,No,No,Yes,No,No,Yes,Not Referred,BHW,8,Limited,44
+HS0383,P0090,2025-12-12,39,20–59,Female,San Roque,Purok 8,Nutrition,Scheduled,Maternal and Child Health,New Visit,No,Yes,No,No,Yes,No,No,No,Not Referred,Doctor,14,Limited,44
+HS0384,P0233,2025-03-29,14,13–19,Male,Poblacion,Purok 8,Nutrition,Walk-in,Maternal and Child Health,New Visit,Yes,No,No,No,No,Yes,No,No,Not Referred,BHW,54,Limited,37
+HS0385,P0101,2025-01-12,70,60+,Male,San Isidro,Purok 7,Immunization,Walk-in,Primary Care,Follow-up Visit,Yes,No,No,No,No,Yes,No,No,Not Referred,BHW,64,Available,35
+HS0386,P0061,2025-02-14,63,60+,Female,Poblacion,Purok 2,Maternal Care,Walk-in,Family Planning,Follow-up Visit,Yes,Yes,Yes,Yes,No,No,No,No,Not Referred,Doctor,52,Available,50
+HS0387,P0146,2025-01-25,5,0–5,Female,New Visayas,Purok 7,General Consultation,Follow-up,Primary Care,Follow-up Visit,No,No,No,No,Yes,No,No,No,Not Referred,Doctor,115,Available,35
+HS0388,P0085,2025-10-31,17,13–19,Female,Poblacion,Purok 6,Child Health,Scheduled,Family Planning,New Visit,Yes,No,No,No,Yes,No,No,No,Not Referred,Midwife,31,Available,54
+HS0389,P0231,2025-11-22,2,0–5,Female,Poblacion,Purok 3,Child Health,Scheduled,Maternal and Child Health,Follow-up Visit,Yes,Yes,No,Yes,No,Yes,No,No,Not Referred,Doctor,50,Limited,29
+HS0390,P0236,2025-02-25,24,20–59,Male,Poblacion,Purok 6,Family Planning,Scheduled,Family Planning,New Visit,No,No,No,Yes,No,No,No,No,Not Referred,Midwife,33,Available,50
+HS0391,P0080,2025-09-30,9,6–12,Female,Poblacion,Purok 3,Family Planning,Follow-up,Primary Care,New Visit,Yes,No,No,Yes,No,No,No,Yes,Not Referred,Doctor,39,Available,41
+HS0392,P0138,2025-03-07,61,60+,Male,San Roque,Purok 5,Immunization,Scheduled,Primary Care,New Visit,Yes,Yes,No,Yes,No,No,Yes,No,Not Referred,Doctor,72,Available,37
+HS0393,P0255,2025-05-15,45,20–59,Male,San Isidro,Purok 7,Child Health,Walk-in,Family Planning,Follow-up Visit,Yes,Yes,Yes,No,No,No,Yes,No,Not Referred,BHW,40,Available,33
+HS0394,P0193,2025-08-07,84,60+,Male,New Visayas,Purok 2,Family Planning,Walk-in,Family Planning,New Visit,No,Yes,No,Yes,No,No,No,No,Referred,Doctor,41,Available,38
+HS0395,P0056,2025-09-20,64,60+,Female,San Isidro,Purok 3,General Consultation,Scheduled,Nutrition,Follow-up Visit,No,No,No,No,No,No,No,No,Not Referred,Nurse,82,Available,41
+HS0396,P0154,2025-11-16,52,20–59,Female,San Roque,Purok 7,Nutrition,Scheduled,Primary Care,Follow-up Visit,No,Yes,No,No,No,No,No,Yes,Not Referred,Nurse,101,Available,29
+HS0397,P0161,2025-01-17,44,20–59,Male,Santa Cruz,Purok 4,General Consultation,Follow-up,Family Planning,Follow-up Visit,Yes,Yes,Yes,No,No,No,No,Yes,Not Referred,Doctor,29,Available,35
+HS0398,P0170,2025-03-13,5,0–5,Male,Santa Cruz,Purok 8,Nutrition,Scheduled,Maternal and Child Health,Follow-up Visit,Yes,Yes,No,Yes,No,Yes,No,Yes,Not Referred,Nurse,17,Available,37
+HS0399,P0007,2025-04-13,6,6–12,Female,Santa Cruz,Purok 1,Child Health,Follow-up,Family Planning,Follow-up Visit,No,Yes,No,No,No,No,No,No,Not Referred,Nurse,32,Limited,44
+HS0400,P0078,2025-04-24,53,20–59,Male,San Isidro,Purok 6,General Consultation,Scheduled,Family Planning,New Visit,No,Yes,No,No,No,No,No,No,Not Referred,Nurse,72,Available,44
+HS0401,P0222,2025-12-31,1,0–5,Female,San Roque,Purok 7,Maternal Care,Scheduled,Family Planning,New Visit,Yes,No,No,No,No,No,No,No,Not Referred,Doctor,116,Available,44
+HS0402,P0063,2025-10-11,4,0–5,Male,New Visayas,Purok 8,General Consultation,Scheduled,Nutrition,Follow-up Visit,No,No,No,No,Yes,No,No,No,Not Referred,Midwife,23,Available,54
+HS0403,P0078,2025-04-27,19,13–19,Female,New Visayas,Purok 2,Child Health,Scheduled,Nutrition,New Visit,No,Yes,No,Yes,No,No,No,No,Not Referred,Doctor,9,Available,44
+HS0404,P0084,2025-12-21,76,60+,Female,Santa Cruz,Purok 8,Child Health,Follow-up,Nutrition,New Visit,No,Yes,No,Yes,Yes,No,No,No,Not Referred,Nurse,66,Limited,44
+HS0405,P0046,2025-07-02,40,20–59,Female,Santa Cruz,Purok 4,Maternal Care,Walk-in,Primary Care,New Visit,No,Yes,No,No,Yes,No,No,No,Not Referred,Nurse,119,Available,42
+HS0406,P0041,2025-07-02,61,60+,Female,New Visayas,Purok 3,Family Planning,Scheduled,Maternal and Child Health,New Visit,Yes,No,Yes,No,Yes,No,Yes,No,Not Referred,Nurse,69,Unavailable,42
+HS0407,P0090,2025-06-08,35,20–59,Female,Santa Cruz,Purok 3,General Consultation,Walk-in,Nutrition,New Visit,Yes,No,No,No,No,No,No,No,Not Referred,Midwife,112,Limited,53
+HS0408,P0227,2025-02-22,15,13–19,Female,New Visayas,Purok 6,General Consultation,Follow-up,Family Planning,New Visit,Yes,No,Yes,Yes,No,No,Yes,No,Not Referred,Doctor,79,Available,50
+HS0409,P0001,2025-12-08,32,20–59,Female,Poblacion,Purok 6,Immunization,Follow-up,Nutrition,Follow-up Visit,Yes,No,No,No,No,Yes,Yes,No,Not Referred,Doctor,8,Available,44
+HS0410,P0074,2025-01-06,8,6–12,Male,San Isidro,Purok 4,General Consultation,Scheduled,Nutrition,New Visit,No,Yes,No,Yes,No,No,No,No,Not Referred,BHW,54,Available,35
+HS0411,P0016,2025-03-05,66,60+,Female,Poblacion,Purok 1,Immunization,Follow-up,Primary Care,Follow-up Visit,No,Yes,No,No,No,No,No,No,Not Referred,Nurse,94,Available,37
+HS0412,P0146,2025-03-25,16,13–19,Male,Poblacion,Purok 8,General Consultation,Scheduled,Maternal and Child Health,Follow-up Visit,No,Yes,No,No,No,Yes,No,No,Not Referred,Doctor,64,Available,37
+HS0413,P0065,2025-04-12,32,20–59,Male,San Roque,Purok 2,Immunization,Walk-in,Nutrition,New Visit,Yes,No,No,No,Yes,No,No,No,Not Referred,Doctor,27,Available,44
+HS0414,P0206,2025-02-18,84,60+,Female,San Isidro,Purok 1,Immunization,Scheduled,Family Planning,Follow-up Visit,No,Yes,No,Yes,No,Yes,No,No,Not Referred,Doctor,25,Available,50
+HS0415,P0152,2025-01-07,51,20–59,Female,San Roque,Purok 5,Family Planning,Follow-up,Maternal and Child Health,Follow-up Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Doctor,81,Available,35
+HS0416,P0204,2025-09-05,39,20–59,Male,San Roque,Purok 4,General Consultation,Walk-in,Primary Care,Follow-up Visit,No,No,No,No,No,No,No,No,Not Referred,BHW,58,Available,41
+HS0417,P0165,2025-12-20,47,20–59,Male,Santa Cruz,Purok 5,Family Planning,Walk-in,Maternal and Child Health,New Visit,Yes,No,Yes,No,No,No,No,No,Not Referred,BHW,71,Available,44
+HS0418,P0114,2025-02-14,67,60+,Female,New Visayas,Purok 8,Immunization,Walk-in,Primary Care,New Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Midwife,48,Unavailable,50
+HS0419,P0223,2025-04-19,22,20–59,Male,New Visayas,Purok 1,General Consultation,Follow-up,Nutrition,New Visit,Yes,No,No,No,Yes,No,No,No,Not Referred,Nurse,44,Available,44
+HS0420,P0124,2025-07-04,55,20–59,Female,San Isidro,Purok 3,Immunization,Scheduled,Nutrition,Follow-up Visit,No,No,No,No,No,No,No,No,Referred,Doctor,82,Available,42
+HS0421,P0247,2025-12-05,75,60+,Female,San Isidro,Purok 5,Immunization,Follow-up,Family Planning,Follow-up Visit,Yes,No,No,Yes,No,No,No,No,Not Referred,Doctor,5,Unavailable,44
+HS0422,P0258,2025-09-11,49,20–59,Male,Santa Cruz,Purok 7,General Consultation,Follow-up,Family Planning,Follow-up Visit,Yes,No,No,No,No,No,No,No,Not Referred,Nurse,55,Available,41
+HS0423,P0153,2025-10-07,38,20–59,Female,Poblacion,Purok 5,Immunization,Scheduled,Primary Care,Follow-up Visit,Yes,Yes,No,Yes,No,No,No,No,Not Referred,Midwife,48,Available,54
+HS0424,P0175,2025-08-01,13,13–19,Male,San Roque,Purok 4,General Consultation,Follow-up,Primary Care,Follow-up Visit,No,No,No,No,Yes,No,No,No,Not Referred,Doctor,95,Available,38
+HS0425,P0067,2025-06-02,22,20–59,Female,San Roque,Purok 5,Immunization,Walk-in,Maternal and Child Health,Follow-up Visit,Yes,No,No,No,Yes,No,No,No,Not Referred,Doctor,89,Available,53
+HS0426,P0211,2025-03-14,81,60+,Male,Poblacion,Purok 8,Maternal Care,Walk-in,Primary Care,New Visit,Yes,No,No,Yes,Yes,No,No,No,Referred,Midwife,54,Limited,37
+HS0427,P0174,2025-11-12,47,20–59,Female,Santa Cruz,Purok 4,Immunization,Scheduled,Family Planning,Follow-up Visit,Yes,No,No,Yes,Yes,No,No,No,Referred,Doctor,35,Available,29
+HS0428,P0234,2025-10-21,26,20–59,Female,San Isidro,Purok 8,Family Planning,Scheduled,Primary Care,New Visit,Yes,No,No,Yes,Yes,No,No,No,Not Referred,BHW,32,Available,54
+HS0429,P0070,2025-01-10,36,20–59,Female,Poblacion,Purok 7,General Consultation,Walk-in,Primary Care,New Visit,No,No,No,Yes,No,No,No,Yes,Not Referred,Doctor,29,Available,35
+HS0430,P0204,2025-09-19,50,20–59,Female,Santa Cruz,Purok 3,Nutrition,Walk-in,Family Planning,New Visit,No,No,No,No,No,No,No,No,Not Referred,BHW,36,Available,41
+HS0431,P0122,2025-01-31,46,20–59,Male,Poblacion,Purok 2,Child Health,Walk-in,Family Planning,Follow-up Visit,Yes,No,No,No,No,No,Yes,No,Not Referred,Nurse,93,Available,35
+HS0432,P0048,2025-09-27,60,60+,Female,Santa Cruz,Purok 7,Nutrition,Follow-up,Primary Care,New Visit,No,No,Yes,Yes,No,No,No,No,Not Referred,Midwife,10,Limited,41
+HS0433,P0045,2025-10-29,22,20–59,Female,Poblacion,Purok 2,Family Planning,Follow-up,Maternal and Child Health,New Visit,Yes,Yes,No,No,Yes,No,No,No,Not Referred,Doctor,8,Available,54
+HS0434,P0146,2025-02-17,56,20–59,Female,San Roque,Purok 3,General Consultation,Follow-up,Nutrition,New Visit,No,No,No,No,No,No,No,No,Not Referred,Midwife,67,Available,50
+HS0435,P0083,2025-06-08,38,20–59,Female,New Visayas,Purok 2,Immunization,Scheduled,Nutrition,New Visit,Yes,Yes,No,No,Yes,No,No,No,Referred,Midwife,30,Available,53
+HS0436,P0027,2025-02-15,80,60+,Male,San Isidro,Purok 5,General Consultation,Scheduled,Family Planning,New Visit,Yes,No,No,No,No,Yes,No,No,Not Referred,Midwife,101,Unavailable,50
+HS0437,P0111,2025-07-27,14,13–19,Female,Santa Cruz,Purok 3,Family Planning,Follow-up,Maternal and Child Health,Follow-up Visit,Yes,No,Yes,No,Yes,Yes,No,No,Not Referred,BHW,92,Available,42
+HS0438,P0170,2025-12-05,13,13–19,Male,Santa Cruz,Purok 6,Maternal Care,Scheduled,Primary Care,Follow-up Visit,Yes,No,Yes,No,No,No,No,No,Not Referred,BHW,94,Available,44
+HS0439,P0083,2025-01-30,40,20–59,Female,New Visayas,Purok 8,General Consultation,Walk-in,Maternal and Child Health,New Visit,No,No,Yes,No,No,No,No,No,Not Referred,Nurse,58,Available,35
+HS0440,P0248,2025-05-26,44,20–59,Male,Poblacion,Purok 7,Nutrition,Scheduled,Nutrition,New Visit,No,Yes,No,No,No,No,No,No,Not Referred,Doctor,55,Limited,33
+HS0441,P0202,2025-12-22,59,20–59,Female,Santa Cruz,Purok 8,General Consultation,Follow-up,Nutrition,New Visit,No,Yes,Yes,No,No,No,No,No,Not Referred,Nurse,54,Available,44
+HS0442,P0133,2025-04-20,35,20–59,Female,New Visayas,Purok 1,Maternal Care,Scheduled,Nutrition,New Visit,Yes,No,No,Yes,No,Yes,Yes,Yes,Not Referred,Midwife,27,Limited,44
+HS0443,P0243,2025-02-18,78,60+,Male,Santa Cruz,Purok 4,Child Health,Follow-up,Family Planning,Follow-up Visit,No,No,No,No,Yes,No,No,No,Not Referred,BHW,70,Available,50
+HS0444,P0113,2025-06-28,41,20–59,Male,Poblacion,Purok 2,General Consultation,Follow-up,Family Planning,Follow-up Visit,Yes,No,No,No,No,No,No,No,Not Referred,BHW,105,Unavailable,53
+HS0445,P0037,2025-07-05,11,6–12,Male,New Visayas,Purok 8,Maternal Care,Walk-in,Maternal and Child Health,Follow-up Visit,No,No,No,No,No,No,Yes,No,Not Referred,Nurse,34,Limited,42
+HS0446,P0010,2025-08-30,11,6–12,Female,Poblacion,Purok 6,Family Planning,Follow-up,Maternal and Child Health,New Visit,No,No,No,No,No,No,No,No,Not Referred,Nurse,11,Available,38
+HS0447,P0243,2025-04-25,83,60+,Female,San Roque,Purok 3,General Consultation,Scheduled,Nutrition,Follow-up Visit,Yes,Yes,Yes,No,No,Yes,No,No,Not Referred,BHW,70,Available,44
+HS0448,P0249,2025-12-15,12,6–12,Male,San Roque,Purok 5,Immunization,Scheduled,Maternal and Child Health,New Visit,Yes,Yes,No,No,No,No,Yes,No,Not Referred,Nurse,51,Available,44
+HS0449,P0192,2025-07-10,81,60+,Female,San Roque,Purok 5,General Consultation,Walk-in,Maternal and Child Health,New Visit,Yes,No,Yes,No,No,No,No,No,Not Referred,Nurse,97,Available,42
+HS0450,P0027,2025-04-15,24,20–59,Male,San Roque,Purok 4,Maternal Care,Scheduled,Primary Care,Follow-up Visit,No,No,Yes,No,No,Yes,No,No,Not Referred,Nurse,104,Available,44
+HS0451,P0077,2025-12-17,8,6–12,Female,Poblacion,Purok 4,General Consultation,Walk-in,Maternal and Child Health,Follow-up Visit,No,No,No,No,No,No,No,No,Not Referred,Nurse,115,Available,44
+HS0452,P0011,2025-12-04,26,20–59,Female,San Roque,Purok 1,Nutrition,Walk-in,Nutrition,Follow-up Visit,Yes,No,No,No,Yes,Yes,No,No,Not Referred,Doctor,50,Unavailable,44
+HS0453,P0014,2025-07-02,53,20–59,Male,New Visayas,Purok 4,Family Planning,Follow-up,Family Planning,Follow-up Visit,No,No,Yes,No,Yes,Yes,No,No,Referred,Midwife,109,Available,42
+HS0454,P0064,2025-01-10,37,20–59,Male,San Roque,Purok 3,General Consultation,Walk-in,Family Planning,Follow-up Visit,No,No,No,No,No,No,No,No,Not Referred,Nurse,18,Available,35
+HS0455,P0149,2025-08-06,67,60+,Female,San Isidro,Purok 7,General Consultation,Scheduled,Maternal and Child Health,Follow-up Visit,Yes,No,No,Yes,Yes,No,Yes,No,Not Referred,Nurse,48,Available,38
+HS0456,P0017,2025-07-22,52,20–59,Female,New Visayas,Purok 7,Maternal Care,Walk-in,Primary Care,New Visit,No,Yes,No,No,Yes,No,No,No,Not Referred,Nurse,35,Available,42
+HS0457,P0256,2025-02-24,35,20–59,Male,Poblacion,Purok 7,Child Health,Walk-in,Primary Care,New Visit,Yes,No,Yes,Yes,Yes,No,No,No,Not Referred,Nurse,112,Available,50
+HS0458,P0118,2025-08-20,54,20–59,Female,San Roque,Purok 1,Immunization,Scheduled,Maternal and Child Health,New Visit,No,No,Yes,No,No,No,No,No,Referred,Nurse,74,Available,38
+HS0459,P0069,2025-11-03,83,60+,Female,San Roque,Purok 7,General Consultation,Follow-up,Nutrition,New Visit,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Not Referred,Nurse,47,Available,29
+HS0460,P0134,2025-02-08,36,20–59,Female,San Roque,Purok 4,General Consultation,Follow-up,Family Planning,New Visit,No,No,No,No,Yes,No,No,No,Not Referred,BHW,22,Unavailable,50
+HS0461,P0205,2025-09-22,14,13–19,Male,New Visayas,Purok 4,Nutrition,Scheduled,Family Planning,New Visit,Yes,No,No,No,No,No,Yes,No,Not Referred,Doctor,95,Available,41
+HS0462,P0081,2025-02-21,35,20–59,Male,San Roque,Purok 8,Immunization,Scheduled,Primary Care,Follow-up Visit,Yes,No,No,Yes,No,No,No,No,Not Referred,Doctor,80,Unavailable,50
+HS0463,P0013,2025-10-01,72,60+,Female,New Visayas,Purok 7,Family Planning,Follow-up,Nutrition,Follow-up Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Nurse,103,Available,54
+HS0464,P0014,2025-06-02,19,13–19,Female,Poblacion,Purok 1,Immunization,Walk-in,Maternal and Child Health,Follow-up Visit,No,No,Yes,No,No,No,No,No,Not Referred,BHW,55,Available,53
+HS0465,P0221,2025-01-03,81,60+,Female,Santa Cruz,Purok 3,Nutrition,Follow-up,Primary Care,New Visit,Yes,Yes,No,No,No,Yes,No,No,Not Referred,Midwife,22,Available,35
+HS0466,P0029,2025-12-19,51,20–59,Female,San Roque,Purok 6,General Consultation,Walk-in,Nutrition,Follow-up Visit,No,No,Yes,Yes,No,No,Yes,No,Referred,Doctor,43,Available,44
+HS0467,P0165,2025-03-02,52,20–59,Female,San Isidro,Purok 5,General Consultation,Walk-in,Primary Care,New Visit,No,No,No,No,No,No,No,No,Not Referred,Midwife,76,Limited,37
+HS0468,P0100,2025-08-06,27,20–59,Female,San Isidro,Purok 3,Nutrition,Scheduled,Maternal and Child Health,New Visit,No,No,Yes,No,Yes,No,No,No,Not Referred,BHW,32,Available,38
+HS0469,P0202,2025-03-08,79,60+,Male,Santa Cruz,Purok 5,Nutrition,Walk-in,Nutrition,New Visit,No,No,No,No,No,Yes,No,No,Not Referred,Nurse,13,Available,37
+HS0470,P0016,2025-12-07,4,0–5,Female,Santa Cruz,Purok 7,General Consultation,Follow-up,Maternal and Child Health,New Visit,No,Yes,No,Yes,Yes,Yes,No,No,Not Referred,Nurse,100,Limited,44
+HS0471,P0233,2025-09-27,26,20–59,Female,Santa Cruz,Purok 2,Immunization,Follow-up,Nutrition,New Visit,Yes,No,Yes,No,Yes,No,No,No,Not Referred,Midwife,66,Available,41
+HS0472,P0181,2025-10-21,36,20–59,Female,Poblacion,Purok 6,Immunization,Scheduled,Maternal and Child Health,Follow-up Visit,No,No,Yes,No,No,Yes,No,No,Not Referred,BHW,51,Limited,54
+HS0473,P0117,2025-06-07,41,20–59,Male,San Roque,Purok 6,Immunization,Follow-up,Family Planning,Follow-up Visit,Yes,Yes,No,No,Yes,Yes,No,No,Not Referred,Nurse,69,Available,53
+HS0474,P0054,2025-06-20,41,20–59,Male,New Visayas,Purok 8,General Consultation,Follow-up,Primary Care,Follow-up Visit,No,Yes,Yes,No,Yes,No,Yes,No,Not Referred,Nurse,90,Unavailable,53
+HS0475,P0254,2025-08-20,13,13–19,Female,Poblacion,Purok 3,Family Planning,Follow-up,Primary Care,New Visit,Yes,Yes,No,Yes,No,No,No,No,Not Referred,BHW,5,Available,38
+HS0476,P0079,2025-10-14,20,20–59,Male,San Roque,Purok 2,General Consultation,Follow-up,Nutrition,Follow-up Visit,No,No,No,No,No,No,Yes,No,Referred,Midwife,56,Available,54
+HS0477,P0128,2025-11-06,9,6–12,Female,San Roque,Purok 5,Child Health,Scheduled,Maternal and Child Health,Follow-up Visit,No,No,No,No,Yes,No,No,Yes,Referred,Nurse,34,Available,29
+HS0478,P0103,2025-01-07,49,20–59,Female,New Visayas,Purok 5,General Consultation,Walk-in,Nutrition,New Visit,Yes,No,Yes,No,Yes,No,No,No,Not Referred,Midwife,15,Available,35
+HS0479,P0060,2025-08-31,30,20–59,Male,San Isidro,Purok 4,General Consultation,Follow-up,Primary Care,Follow-up Visit,No,No,No,No,Yes,No,No,No,Not Referred,Midwife,9,Unavailable,38
+HS0480,P0108,2025-02-09,49,20–59,Female,San Roque,Purok 7,Maternal Care,Scheduled,Nutrition,New Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,Midwife,56,Available,50
+HS0481,P0040,2025-04-16,51,20–59,Female,Santa Cruz,Purok 7,General Consultation,Follow-up,Family Planning,New Visit,Yes,No,No,No,No,No,No,No,Not Referred,Midwife,68,Available,44
+HS0482,P0001,2025-10-30,60,60+,Male,Poblacion,Purok 2,Maternal Care,Follow-up,Primary Care,New Visit,No,Yes,Yes,No,No,No,No,No,Not Referred,BHW,63,Available,54
+HS0483,P0076,2025-04-02,47,20–59,Female,New Visayas,Purok 7,General Consultation,Walk-in,Maternal and Child Health,New Visit,No,Yes,No,No,No,No,No,No,Not Referred,Nurse,95,Unavailable,44
+HS0484,P0030,2025-10-18,56,20–59,Male,New Visayas,Purok 2,Nutrition,Scheduled,Family Planning,New Visit,Yes,Yes,No,Yes,No,No,No,No,Not Referred,BHW,58,Available,54
+HS0485,P0108,2025-06-18,50,20–59,Female,Santa Cruz,Purok 4,Child Health,Walk-in,Nutrition,New Visit,No,Yes,Yes,No,No,No,No,Yes,Not Referred,Nurse,73,Limited,53
+HS0486,P0224,2025-03-26,56,20–59,Female,Santa Cruz,Purok 1,Family Planning,Walk-in,Primary Care,New Visit,No,No,Yes,No,No,No,Yes,No,Not Referred,BHW,99,Available,37
+HS0487,P0043,2025-05-02,53,20–59,Female,Santa Cruz,Purok 3,General Consultation,Follow-up,Primary Care,Follow-up Visit,No,No,No,No,Yes,No,No,Yes,Not Referred,Midwife,81,Unavailable,33
+HS0488,P0001,2025-07-13,27,20–59,Female,Santa Cruz,Purok 8,General Consultation,Follow-up,Family Planning,New Visit,No,No,No,Yes,Yes,No,No,No,Not Referred,Midwife,110,Available,42
+HS0489,P0029,2025-10-07,21,20–59,Female,New Visayas,Purok 4,Immunization,Follow-up,Family Planning,New Visit,Yes,Yes,No,Yes,No,No,No,No,Not Referred,Midwife,30,Available,54
+HS0490,P0132,2025-08-10,67,60+,Female,San Roque,Purok 6,Maternal Care,Follow-up,Maternal and Child Health,New Visit,Yes,Yes,No,No,No,No,No,No,Not Referred,BHW,96,Available,38
+HS0491,P0072,2025-12-07,30,20–59,Male,San Roque,Purok 1,General Consultation,Scheduled,Maternal and Child Health,Follow-up Visit,No,Yes,No,Yes,Yes,No,No,No,Not Referred,Doctor,85,Available,44
+HS0492,P0127,2025-11-13,47,20–59,Female,Santa Cruz,Purok 6,General Consultation,Scheduled,Family Planning,Follow-up Visit,No,No,No,Yes,No,No,No,No,Not Referred,Doctor,72,Unavailable,29
+HS0493,P0008,2025-10-02,17,13–19,Female,Poblacion,Purok 3,Immunization,Follow-up,Primary Care,Follow-up Visit,Yes,Yes,No,No,No,No,Yes,Yes,Not Referred,BHW,5,Unavailable,54
+HS0494,P0087,2025-08-09,37,20–59,Female,New Visayas,Purok 6,General Consultation,Scheduled,Primary Care,New Visit,No,Yes,No,No,No,No,No,Yes,Not Referred,Nurse,67,Available,38
+HS0495,P0107,2025-04-16,46,20–59,Female,Santa Cruz,Purok 8,Immunization,Scheduled,Family Planning,New Visit,No,No,No,Yes,No,No,No,Yes,Not Referred,Doctor,104,Unavailable,44
+HS0496,P0112,2025-05-31,54,20–59,Female,Santa Cruz,Purok 5,General Consultation,Walk-in,Primary Care,Follow-up Visit,No,No,No,Yes,No,Yes,Yes,Yes,Not Referred,Doctor,79,Available,33
+HS0497,P0143,2025-02-13,45,20–59,Male,San Isidro,Purok 1,General Consultation,Follow-up,Family Planning,New Visit,Yes,No,No,No,No,No,No,No,Not Referred,Doctor,5,Available,50
+HS0498,P0203,2025-05-17,31,20–59,Female,San Isidro,Purok 4,Maternal Care,Follow-up,Maternal and Child Health,Follow-up Visit,Yes,Yes,Yes,No,Yes,No,No,No,Not Referred,Doctor,38,Available,33
+HS0499,P0122,2025-12-05,82,60+,Male,San Roque,Purok 1,Immunization,Follow-up,Family Planning,Follow-up Visit,Yes,No,Yes,No,Yes,No,No,No,Not Referred,Nurse,71,Available,44
+HS0500,P0218,2025-06-05,44,20–59,Male,Santa Cruz,Purok 4,General Consultation,Scheduled,Primary Care,New Visit,No,Yes,No,Yes,No,No,No,No,Not Referred,Midwife,99,Available,53
